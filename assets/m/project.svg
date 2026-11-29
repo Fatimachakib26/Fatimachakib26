@@ -1,48 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1134" viewBox="0 0 600 1134" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1494.6" viewBox="0 0 600 1494.6" role="img" aria-labelledby="t d">
   <title id="t">Featured project — AI-driven FP&amp;A Forecasting</title>
-  <desc id="d">CONTEXT: Expleo Group · Financial Engineering &amp; AI internship · Jul–Aug 2026. OBJECTIVE: Forecast monthly revenue to support budgeting and performance tracking. DATA: Historical monthly financial data. METHOD: Preparation → trend &amp; seasonality → XGBoost → evaluation → FP&amp;A reporting. TOOLS: Python · XGBoost · time series forecasting · Power BI. OUTPUT: Forecasting pipeline · model report · dashboard · documentation. Pipeline: data preparation, trend and seasonality, XGBoost model, forecast, dashboard.</desc>
-  <defs>
-    <linearGradient id="hp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF6FAE"/><stop offset=".55" stop-color="#F7A8C4"/><stop offset="1" stop-color="#C9A9F5"/></linearGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="#FF6FAE" stop-opacity=".9"/><stop offset="1" stop-color="#FF6FAE" stop-opacity="0"/></radialGradient>
-    <radialGradient id="neb"><stop offset="0" stop-color="#FF6FAE" stop-opacity=".16"/><stop offset="1" stop-color="#FF6FAE" stop-opacity="0"/></radialGradient>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#FFFFFF" opacity=".025"/></pattern>
-    
-  </defs>
-  <style>
-text{font-family:'SF Mono','Menlo','Consolas','Liberation Mono','Courier New',monospace}
-.in{animation:in .6s ease-out var(--d,0s) both}@keyframes in{from{opacity:0;transform:translateY(6px)}}
-.fade{animation:fade .8s ease-out var(--d,0s) both}@keyframes fade{from{opacity:0}}
-.blink{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
-.tw{transform-box:fill-box;transform-origin:center;animation:tw 3.6s ease-in-out var(--d,0s) infinite}
-@keyframes tw{0%,100%{opacity:.3;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1) rotate(30deg)}}
-.live{animation:live 1.6s ease-in-out infinite}@keyframes live{50%{opacity:.25}}
-.bar{transform-box:fill-box;transform-origin:left;animation:bar 7.5s ease-in-out infinite;animation-delay:var(--d)}
-@keyframes bar{0%{transform:scaleX(0)}12%,85%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
-.ok{animation:ok 7.5s steps(1) infinite;animation-delay:var(--d)}@keyframes ok{0%{opacity:0}12%,85%{opacity:1}100%{opacity:0}}</style>
-  <rect x="1" y="1" width="598" height="1132" rx="18" fill="#1A0E17" stroke="#3D2232" stroke-width="2"/><circle cx="510" cy="113" r="567" fill="url(#neb)"/><rect x="1" y="1" width="598" height="1132" rx="18" fill="url(#scan)"/><path d="M1 46H599" stroke="#3D2232" stroke-width="1.5"/><circle cx="26" cy="24" r="6.5" fill="#FF6FAE"/><circle cx="48" cy="24" r="6.5" fill="#FFB892"/><circle cx="70" cy="24" r="6.5" fill="#C9A9F5"/><text x="96" y="30" font-size="17" letter-spacing="1.5" fill="#A27D90">FEATURED PROJECT</text><text x="576" y="30" text-anchor="end" font-size="17" font-weight="700" letter-spacing="1" fill="#FFB892">FPA &lt;GO></text>
-  <clipPath id="c2"><rect x="28" y="75" height="29" width="0"><animate attributeName="width" from="0" to="227" dur="1s" begin="0.2s" fill="freeze" calcMode="discrete" values="0;13;25;38;50;63;76;88;101;113;126;139;151;164;176;189;202;214;227"/></rect></clipPath><text x="28" y="96" font-size="21" fill="#FBE9F0" clip-path="url(#c2)">> RUN FPA_FORECAST</text><rect class="blink" x="259" y="78" width="12" height="22" fill="#FF6FAE" opacity="0"><set attributeName="opacity" to="1" begin="1.2s"/></rect>
-  <text x="28" y="152" font-size="30" font-weight="700" fill="#FF6FAE">AI-driven FP&amp;A</text>
-  <text x="28" y="192" font-size="30" font-weight="700" fill="#FF6FAE">Forecasting</text>
-  <text class="in" style="--d:0.90s" x="28" y="242" font-size="18" fill="#FFB892">CONTEXT</text>
-  <text class="in" style="--d:0.90s" x="28" y="272" font-size="19" fill="#FBE9F0">Expleo Group · Financial Engineering &amp;</text>
-  <text class="in" style="--d:0.90s" x="28" y="300" font-size="19" fill="#FBE9F0">AI internship · Jul–Aug 2026</text>
-  <text class="in" style="--d:1.04s" x="28" y="342" font-size="18" fill="#FFB892">OBJECTIVE</text>
-  <text class="in" style="--d:1.04s" x="28" y="372" font-size="19" fill="#FBE9F0">Forecast monthly revenue to support</text>
-  <text class="in" style="--d:1.04s" x="28" y="400" font-size="19" fill="#FBE9F0">budgeting and performance tracking</text>
-  <text class="in" style="--d:1.18s" x="28" y="442" font-size="18" fill="#FFB892">DATA</text>
-  <text class="in" style="--d:1.18s" x="28" y="472" font-size="19" fill="#FBE9F0">Historical monthly financial data</text>
-  <text class="in" style="--d:1.32s" x="28" y="514" font-size="18" fill="#FFB892">METHOD</text>
-  <text class="in" style="--d:1.32s" x="28" y="544" font-size="19" fill="#FBE9F0">Preparation → trend &amp; seasonality →</text>
-  <text class="in" style="--d:1.32s" x="28" y="572" font-size="19" fill="#FBE9F0">XGBoost → evaluation → FP&amp;A reporting</text>
-  <text class="in" style="--d:1.46s" x="28" y="614" font-size="18" fill="#FFB892">TOOLS</text>
-  <text class="in" style="--d:1.46s" x="28" y="644" font-size="19" fill="#FBE9F0">Python · XGBoost · time series</text>
-  <text class="in" style="--d:1.46s" x="28" y="672" font-size="19" fill="#FBE9F0">forecasting · Power BI</text>
-  <text class="in" style="--d:1.60s" x="28" y="714" font-size="18" fill="#FFB892">OUTPUT</text>
-  <text class="in" style="--d:1.60s" x="28" y="744" font-size="19" fill="#FBE9F0">Forecasting pipeline · model report ·</text>
-  <text class="in" style="--d:1.60s" x="28" y="772" font-size="19" fill="#FBE9F0">dashboard · documentation</text>
-  <text x="28" y="814" font-size="19" fill="#FBE9F0">[01] DATA PREP</text><text class="ok" style="--d:0.0s" x="572" y="814" text-anchor="end" font-size="17" font-weight="700" fill="#FF6FAE">DONE ♡</text><rect x="28" y="826" width="544" height="12" rx="6" fill="#2A1622"/><rect class="bar" style="--d:0.0s" x="28" y="826" width="544" height="12" rx="6" fill="url(#hp)"/>
-  <text x="28" y="876" font-size="19" fill="#FBE9F0">[02] TREND &amp; SEASON.</text><text class="ok" style="--d:1.1s" x="572" y="876" text-anchor="end" font-size="17" font-weight="700" fill="#FF6FAE">DONE ♡</text><rect x="28" y="888" width="544" height="12" rx="6" fill="#2A1622"/><rect class="bar" style="--d:1.1s" x="28" y="888" width="544" height="12" rx="6" fill="url(#hp)"/>
-  <text x="28" y="938" font-size="19" fill="#FBE9F0">[03] XGBOOST MODEL</text><text class="ok" style="--d:2.2s" x="572" y="938" text-anchor="end" font-size="17" font-weight="700" fill="#FF6FAE">DONE ♡</text><rect x="28" y="950" width="544" height="12" rx="6" fill="#2A1622"/><rect class="bar" style="--d:2.2s" x="28" y="950" width="544" height="12" rx="6" fill="url(#hp)"/>
-  <text x="28" y="1000" font-size="19" fill="#FBE9F0">[04] FORECAST</text><text class="ok" style="--d:3.3s" x="572" y="1000" text-anchor="end" font-size="17" font-weight="700" fill="#FF6FAE">DONE ♡</text><rect x="28" y="1012" width="544" height="12" rx="6" fill="#2A1622"/><rect class="bar" style="--d:3.3s" x="28" y="1012" width="544" height="12" rx="6" fill="url(#hp)"/>
-  <text x="28" y="1062" font-size="19" fill="#FBE9F0">[05] DASHBOARD</text><text class="ok" style="--d:4.4s" x="572" y="1062" text-anchor="end" font-size="17" font-weight="700" fill="#FF6FAE">DONE ♡</text><rect x="28" y="1074" width="544" height="12" rx="6" fill="#2A1622"/><rect class="bar" style="--d:4.4s" x="28" y="1074" width="544" height="12" rx="6" fill="url(#hp)"/>
+  <desc id="d">Expleo Group, July–August 2026. How reliable can a monthly revenue forecast be, and can AI help steer performance? Data: Sales ledger cleaned, controlled and mapped to the analytical reference. Analysis: Revenue growth, portfolio concentration (HHI index) and volatility. Model: XGBoost vs a simple, explainable baseline in a rolling forecast, without leakage. Result: On a short history the simple method wins, a statistically significant gap: secure before industrialising. Tools: Python, XGBoost, Time series, Statistical testing, FP&amp;A.</desc>
+  <style>.s{font-family:'Didot','Bodoni 72','Playfair Display',Georgia,'Times New Roman',serif}.k{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:.28em}text{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
+.in{animation:in 1s ease-out var(--d,0s) both}@keyframes in{from{opacity:0}}
+.ln{stroke-dasharray:1600;animation:ln 3s cubic-bezier(.4,0,.2,1) .3s both}@keyframes ln{from{stroke-dashoffset:1600}}
+.rule{stroke-dasharray:1200;animation:ln 1.6s cubic-bezier(.4,0,.2,1) .1s both}
+.pt{animation:in .6s 3s both}
+.halo{transform-box:fill-box;transform-origin:center;opacity:0;animation:h 2.8s ease-out 3.3s infinite}@keyframes h{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+.step{animation:step 7.5s ease-in-out infinite;animation-delay:var(--d)}@keyframes step{0%,100%{fill:#FBF7F2}8%,40%{fill:#C97A93}}
+</style>
+  <rect width="600" height="1494.6" rx="6" fill="#FBF7F2"/>
+  <text x="40" y="56" class="k" font-size="14" fill="#9E7B83">FEATURED PROJECT</text><path class="rule" d="M40 72H560" stroke="#E7D6CF"/>
+  <text x="40" y="142" class="s" font-size="44" fill="#5A1A30">AI-driven <tspan font-style="italic">FP&amp;A</tspan></text>
+  <text x="40" y="194" class="s" font-size="44" fill="#5A1A30">Forecasting</text>
+  <text x="40" y="234" class="k" font-size="14" fill="#9E7B83">EXPLEO GROUP · JUL–AUG 2026</text>
+  <text x="40" y="278" class="s" font-size="23" font-style="italic" fill="#7A4352">How reliable can a monthly revenue</text>
+  <text x="40" y="310" class="s" font-size="23" font-style="italic" fill="#7A4352">forecast be, and can AI help steer</text>
+  <text x="40" y="342" class="s" font-size="23" font-style="italic" fill="#7A4352">performance?</text>
+  <text x="40" y="380" class="s" font-size="21" fill="#5A1A30">Built an FP&amp;A steering tool and tested</text>
+  <text x="40" y="410" class="s" font-size="21" fill="#5A1A30">whether machine learning improves the</text>
+  <text x="40" y="440" class="s" font-size="21" fill="#5A1A30">monthly revenue forecast.</text>
+  <path d="M40 486H560" stroke="#E7D6CF"/>
+  <text style="--d:0.30s" x="40" y="522" class="k in" font-size="13" fill="#C97A93">DATA</text>
+  <text x="40" y="556" class="s" font-size="22" fill="#5A1A30">Sales ledger cleaned, controlled and</text>
+  <text x="40" y="586" class="s" font-size="22" fill="#5A1A30">mapped to the analytical reference</text>
+  <path d="M40 626H560" stroke="#E7D6CF"/>
+  <text style="--d:0.45s" x="40" y="662" class="k in" font-size="13" fill="#C97A93">ANALYSIS</text>
+  <text x="40" y="696" class="s" font-size="22" fill="#5A1A30">Revenue growth, portfolio</text>
+  <text x="40" y="726" class="s" font-size="22" fill="#5A1A30">concentration (HHI index) and</text>
+  <text x="40" y="756" class="s" font-size="22" fill="#5A1A30">volatility</text>
+  <path d="M40 796H560" stroke="#E7D6CF"/>
+  <text style="--d:0.60s" x="40" y="832" class="k in" font-size="13" fill="#C97A93">MODEL</text>
+  <text x="40" y="866" class="s" font-size="22" fill="#5A1A30">XGBoost vs a simple, explainable</text>
+  <text x="40" y="896" class="s" font-size="22" fill="#5A1A30">baseline in a rolling forecast,</text>
+  <text x="40" y="926" class="s" font-size="22" fill="#5A1A30">without leakage</text>
+  <path d="M40 966H560" stroke="#E7D6CF"/>
+  <text style="--d:0.75s" x="40" y="1002" class="k in" font-size="13" fill="#C97A93">RESULT</text>
+  <text x="40" y="1036" class="s" font-size="22" fill="#5A1A30">On a short history the simple method</text>
+  <text x="40" y="1066" class="s" font-size="22" fill="#5A1A30">wins, a statistically significant</text>
+  <text x="40" y="1096" class="s" font-size="22" fill="#5A1A30">gap: secure before industrialising</text>
+  <path d="M40 1136H560" stroke="#E7D6CF"/>
+  <g class="in" style="--d:.8s"><rect x="40" y="1166" width="84" height="32" rx="16" fill="none" stroke="#C97A93"/><text x="82" y="1188" text-anchor="middle" font-size="17" fill="#5A1A30">Python</text></g><g class="in" style="--d:.8s"><rect x="132" y="1166" width="94" height="32" rx="16" fill="none" stroke="#C97A93"/><text x="179" y="1188" text-anchor="middle" font-size="17" fill="#5A1A30">XGBoost</text></g><g class="in" style="--d:.8s"><rect x="234" y="1166" width="132" height="32" rx="16" fill="none" stroke="#C97A93"/><text x="300" y="1188" text-anchor="middle" font-size="17" fill="#5A1A30">Time series</text></g><g class="in" style="--d:.8s"><rect x="40" y="1206" width="208" height="32" rx="16" fill="none" stroke="#C97A93"/><text x="144" y="1229" text-anchor="middle" font-size="17" fill="#5A1A30">Statistical testing</text></g><g class="in" style="--d:.8s"><rect x="256" y="1206" width="65" height="32" rx="16" fill="none" stroke="#C97A93"/><text x="289" y="1229" text-anchor="middle" font-size="17" fill="#5A1A30">FP&amp;A</text></g>
+  <circle class="step" style="--d:0.0s" cx="48" cy="1278.6" r="6" fill="#FBF7F2" stroke="#C97A93" stroke-width="1.5"/><text x="70" y="1284.6" class="s" font-size="22" font-style="italic" fill="#7A4352">Sales ledger</text>
+  <circle class="step" style="--d:1.1s" cx="48" cy="1318.6" r="6" fill="#FBF7F2" stroke="#C97A93" stroke-width="1.5"/><text x="70" y="1324.6" class="s" font-size="22" font-style="italic" fill="#7A4352">HHI &amp; volatility</text>
+  <circle class="step" style="--d:2.2s" cx="48" cy="1358.6" r="6" fill="#FBF7F2" stroke="#C97A93" stroke-width="1.5"/><text x="70" y="1364.6" class="s" font-size="22" font-style="italic" fill="#7A4352">Baseline vs XGBoost</text>
+  <circle class="step" style="--d:3.3s" cx="48" cy="1398.6" r="6" fill="#FBF7F2" stroke="#C97A93" stroke-width="1.5"/><text x="70" y="1404.6" class="s" font-size="22" font-style="italic" fill="#7A4352">Rolling forecast</text>
+  <circle class="step" style="--d:4.4s" cx="48" cy="1438.6" r="6" fill="#FBF7F2" stroke="#C97A93" stroke-width="1.5"/><text x="70" y="1444.6" class="s" font-size="22" font-style="italic" fill="#7A4352">FP&amp;A steering tool</text>
 </svg>

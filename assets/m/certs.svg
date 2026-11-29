@@ -1,26 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="844" viewBox="0 0 600 844" role="img" aria-labelledby="t d">
-  <title id="t">CERTIFICATIONS  ·  ISSUED</title>
-  <desc id="d">RiskWise: Insurance &amp; Your Financial Future, UIUC, 2026; Corporate Financial Decision-Making for Value Creation, U. Melbourne, 2025; Foundations of Business Strategy, U. Virginia, 2025; Managerial Accounting Fundamentals, U. Virginia, 2024; Recruiting, Hiring &amp; Onboarding Employees, U. Minnesota, 2024</desc>
-  <defs>
-    <linearGradient id="hp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF6FAE"/><stop offset=".55" stop-color="#F7A8C4"/><stop offset="1" stop-color="#C9A9F5"/></linearGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="#FF6FAE" stop-opacity=".9"/><stop offset="1" stop-color="#FF6FAE" stop-opacity="0"/></radialGradient>
-    <radialGradient id="neb"><stop offset="0" stop-color="#FF6FAE" stop-opacity=".16"/><stop offset="1" stop-color="#FF6FAE" stop-opacity="0"/></radialGradient>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#FFFFFF" opacity=".025"/></pattern>
-    
-  </defs>
-  <style>
-text{font-family:'SF Mono','Menlo','Consolas','Liberation Mono','Courier New',monospace}
-.in{animation:in .6s ease-out var(--d,0s) both}@keyframes in{from{opacity:0;transform:translateY(6px)}}
-.fade{animation:fade .8s ease-out var(--d,0s) both}@keyframes fade{from{opacity:0}}
-.blink{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
-.tw{transform-box:fill-box;transform-origin:center;animation:tw 3.6s ease-in-out var(--d,0s) infinite}
-@keyframes tw{0%,100%{opacity:.3;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1) rotate(30deg)}}
-.live{animation:live 1.6s ease-in-out infinite}@keyframes live{50%{opacity:.25}}
-.hl{animation:hl 2.4s ease-in-out infinite}@keyframes hl{50%{fill-opacity:.05}}</style>
-  <rect x="1" y="1" width="598" height="842" rx="18" fill="#1A0E17" stroke="#3D2232" stroke-width="2"/><circle cx="510" cy="84" r="422" fill="url(#neb)"/><rect x="1" y="1" width="598" height="842" rx="18" fill="url(#scan)"/><path d="M1 46H599" stroke="#3D2232" stroke-width="1.5"/><circle cx="26" cy="24" r="6.5" fill="#FF6FAE"/><circle cx="48" cy="24" r="6.5" fill="#FFB892"/><circle cx="70" cy="24" r="6.5" fill="#C9A9F5"/><text x="96" y="30" font-size="17" letter-spacing="1.5" fill="#A27D90">CERTIFICATIONS</text><text x="576" y="30" text-anchor="end" font-size="17" font-weight="700" letter-spacing="1" fill="#FFB892">CERT &lt;GO></text>
-  <g class="in" style="--d:0.30s"><rect class="" x="20" y="76" width="560" height="138" rx="12" fill="#231320" fill-opacity="1" stroke="#3D2232"/><text x="40" y="104" font-size="19" font-weight="700" fill="#FFB892">2026  <tspan fill="#A27D90" font-weight="400">UIUC</tspan></text><text x="40" y="140" font-size="24" font-weight="700" fill="#FBE9F0">RiskWise: Insurance &amp; Your</text><text x="40" y="172" font-size="24" font-weight="700" fill="#FBE9F0">Financial Future</text></g>
-  <g class="in" style="--d:0.45s"><rect class="" x="20" y="228" width="560" height="138" rx="12" fill="#231320" fill-opacity="1" stroke="#3D2232"/><text x="40" y="256" font-size="19" font-weight="700" fill="#FFB892">2025  <tspan fill="#A27D90" font-weight="400">U. Melbourne</tspan></text><text x="40" y="292" font-size="24" font-weight="700" fill="#FBE9F0">Corporate Financial Decision-</text><text x="40" y="324" font-size="24" font-weight="700" fill="#FBE9F0">Making for Value Creation</text></g>
-  <g class="in" style="--d:0.60s"><rect class="" x="20" y="380" width="560" height="138" rx="12" fill="#231320" fill-opacity="1" stroke="#3D2232"/><text x="40" y="408" font-size="19" font-weight="700" fill="#FFB892">2025  <tspan fill="#A27D90" font-weight="400">U. Virginia</tspan></text><text x="40" y="444" font-size="24" font-weight="700" fill="#FBE9F0">Foundations of Business</text><text x="40" y="476" font-size="24" font-weight="700" fill="#FBE9F0">Strategy</text></g>
-  <g class="in" style="--d:0.75s"><rect class="" x="20" y="532" width="560" height="138" rx="12" fill="#231320" fill-opacity="1" stroke="#3D2232"/><text x="40" y="560" font-size="19" font-weight="700" fill="#FFB892">2024  <tspan fill="#A27D90" font-weight="400">U. Virginia</tspan></text><text x="40" y="596" font-size="24" font-weight="700" fill="#FBE9F0">Managerial Accounting</text><text x="40" y="628" font-size="24" font-weight="700" fill="#FBE9F0">Fundamentals</text></g>
-  <g class="in" style="--d:0.90s"><rect class="" x="20" y="684" width="560" height="138" rx="12" fill="#231320" fill-opacity="1" stroke="#3D2232"/><text x="40" y="712" font-size="19" font-weight="700" fill="#FFB892">2024  <tspan fill="#A27D90" font-weight="400">U. Minnesota</tspan></text><text x="40" y="748" font-size="24" font-weight="700" fill="#FBE9F0">Recruiting, Hiring &amp;</text><text x="40" y="780" font-size="24" font-weight="700" fill="#FBE9F0">Onboarding Employees</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1399" viewBox="0 0 600 1399" role="img" aria-labelledby="t d">
+  <title id="t">Certifications</title>
+  <desc id="d">AI &amp; Data for Finance: Automate Financial Insights with AI Tools &amp; Dashboards (Board Infinity), Apply AI &amp; Machine Learning to Financial Forecasting (Board Infinity), Master Financial Analysis &amp; Modeling Fundamentals (Board Infinity); Corporate Finance &amp; Risk: Corporate Finance II: Financing Investments and Managing Risk (University of Illinois Urbana-Champaign), Corporate Financial Decision-Making for Value Creation (University of Melbourne), RiskWise: Insurance and Your Financial Future (University of Illinois Urbana-Champaign), Managerial Accounting Fundamentals (University of Virginia); Strategy &amp; Management: Business Strategy (University of Illinois Urbana-Champaign), Foundations of Business Strategy (University of Virginia), Recruiting, Hiring &amp; Onboarding Employees (University of Minnesota).</desc>
+  <style>.s{font-family:'Didot','Bodoni 72','Playfair Display',Georgia,'Times New Roman',serif}.k{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:.28em}text{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
+.in{animation:in 1s ease-out var(--d,0s) both}@keyframes in{from{opacity:0}}
+.ln{stroke-dasharray:1600;animation:ln 3s cubic-bezier(.4,0,.2,1) .3s both}@keyframes ln{from{stroke-dashoffset:1600}}
+.rule{stroke-dasharray:1200;animation:ln 1.6s cubic-bezier(.4,0,.2,1) .1s both}
+.pt{animation:in .6s 3s both}
+.halo{transform-box:fill-box;transform-origin:center;opacity:0;animation:h 2.8s ease-out 3.3s infinite}@keyframes h{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+.step{animation:step 7.5s ease-in-out infinite;animation-delay:var(--d)}@keyframes step{0%,100%{fill:#FBF7F2}8%,40%{fill:#C97A93}}
+</style>
+  <rect width="600" height="1399" rx="6" fill="#FBF7F2"/>
+  <text x="40" y="56" class="k" font-size="14" fill="#9E7B83">CERTIFICATIONS</text><path class="rule" d="M40 72H560" stroke="#E7D6CF"/>
+  <text x="40" y="116" class="s" font-size="20" font-style="italic" fill="#9E7B83">Coursera · university &amp; industry courses</text>
+  <text x="40" y="172" class="s" font-size="34" fill="#5A1A30">AI &amp; Data for Finance</text>
+  <text x="40" y="220" class="s" font-size="24" fill="#5A1A30">Automate Financial Insights with</text>
+  <text x="40" y="251" class="s" font-size="24" fill="#5A1A30">AI Tools &amp; Dashboards</text>
+  <text x="40" y="284" class="k" font-size="12" fill="#C97A93">BOARD INFINITY</text>
+  <text x="40" y="328" class="s" font-size="24" fill="#5A1A30">Apply AI &amp; Machine Learning to</text>
+  <text x="40" y="359" class="s" font-size="24" fill="#5A1A30">Financial Forecasting</text>
+  <text x="40" y="392" class="k" font-size="12" fill="#C97A93">BOARD INFINITY</text>
+  <text x="40" y="436" class="s" font-size="24" fill="#5A1A30">Master Financial Analysis &amp;</text>
+  <text x="40" y="467" class="s" font-size="24" fill="#5A1A30">Modeling Fundamentals</text>
+  <text x="40" y="500" class="k" font-size="12" fill="#C97A93">BOARD INFINITY</text>
+  <path d="M40 534H560" stroke="#E7D6CF"/>
+  <text x="40" y="592" class="s" font-size="34" fill="#5A1A30">Corporate Finance &amp; Risk</text>
+  <text x="40" y="640" class="s" font-size="24" fill="#5A1A30">Corporate Finance II: Financing</text>
+  <text x="40" y="671" class="s" font-size="24" fill="#5A1A30">Investments and Managing Risk</text>
+  <text x="40" y="704" class="k" font-size="12" fill="#C97A93">UNIVERSITY OF ILLINOIS URBANA-CHAMPAIGN</text>
+  <text x="40" y="748" class="s" font-size="24" fill="#5A1A30">Corporate Financial Decision-</text>
+  <text x="40" y="779" class="s" font-size="24" fill="#5A1A30">Making for Value Creation</text>
+  <text x="40" y="812" class="k" font-size="12" fill="#C97A93">UNIVERSITY OF MELBOURNE</text>
+  <text x="40" y="856" class="s" font-size="24" fill="#5A1A30">RiskWise: Insurance and Your</text>
+  <text x="40" y="887" class="s" font-size="24" fill="#5A1A30">Financial Future</text>
+  <text x="40" y="920" class="k" font-size="12" fill="#C97A93">UNIVERSITY OF ILLINOIS URBANA-CHAMPAIGN</text>
+  <text x="40" y="964" class="s" font-size="24" fill="#5A1A30">Managerial Accounting Fundamentals</text>
+  <text x="40" y="997" class="k" font-size="12" fill="#C97A93">UNIVERSITY OF VIRGINIA</text>
+  <path d="M40 1031H560" stroke="#E7D6CF"/>
+  <text x="40" y="1089" class="s" font-size="34" fill="#5A1A30">Strategy &amp; Management</text>
+  <text x="40" y="1137" class="s" font-size="24" fill="#5A1A30">Business Strategy</text>
+  <text x="40" y="1170" class="k" font-size="12" fill="#C97A93">UNIVERSITY OF ILLINOIS URBANA-CHAMPAIGN</text>
+  <text x="40" y="1214" class="s" font-size="24" fill="#5A1A30">Foundations of Business Strategy</text>
+  <text x="40" y="1247" class="k" font-size="12" fill="#C97A93">UNIVERSITY OF VIRGINIA</text>
+  <text x="40" y="1291" class="s" font-size="24" fill="#5A1A30">Recruiting, Hiring &amp; Onboarding</text>
+  <text x="40" y="1322" class="s" font-size="24" fill="#5A1A30">Employees</text>
+  <text x="40" y="1355" class="k" font-size="12" fill="#C97A93">UNIVERSITY OF MINNESOTA</text>
 </svg>

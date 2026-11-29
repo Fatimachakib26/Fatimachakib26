@@ -1,69 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
   <title id="t">Skills</title>
-  <desc id="d">Finance: FP&amp;A · budgeting, Financial modelling, Corporate finance, Actuarial science · risk, Accounting · audit · tax; Data Analytics: Python, Power BI · dashboards, Advanced Excel, Statistics, Data visualisation; AI &amp; Forecasting: Time series forecasting, XGBoost, Machine learning, Predictive analytics</desc>
+  <desc id="d">FINANCE: FP&amp;A · budgeting, Financial modelling, Corporate finance, Actuarial science, Financial risk, Accounting · audit · tax; DATA ANALYTICS: Python, Power BI, Advanced Excel, Statistics, Data visualisation; AI &amp; FORECASTING: Time series, XGBoost, Machine learning, Predictive analytics</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#24111B"/><stop offset="1" stop-color="#341827"/></linearGradient>
-    <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7C3D2"/><stop offset=".5" stop-color="#C98B9A"/><stop offset="1" stop-color="#F3A9BE"/></linearGradient>
-    <linearGradient id="rgh" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#F3A9BE" stop-opacity="0"/><stop offset=".5" stop-color="#F3A9BE"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></linearGradient>
-    <radialGradient id="blush"><stop offset="0" stop-color="#F3A9BE" stop-opacity=".20"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></radialGradient>
-    <radialGradient id="pearl" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#F7E6EA"/><stop offset="1" stop-color="#D9B8C4"/></radialGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".3" stop-color="#F7C3D2"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></radialGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
-    <clipPath id="card"><rect width="1200" height="420" rx="30"/></clipPath>
+    <linearGradient id="hp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF6FAE"/><stop offset=".55" stop-color="#F7A8C4"/><stop offset="1" stop-color="#C9A9F5"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#FF6FAE" stop-opacity=".9"/><stop offset="1" stop-color="#FF6FAE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="neb"><stop offset="0" stop-color="#FF6FAE" stop-opacity=".16"/><stop offset="1" stop-color="#FF6FAE" stop-opacity="0"/></radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#FFFFFF" opacity=".025"/></pattern>
     
   </defs>
   <style>
-.serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
-.sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
-.in{animation:rise .8s cubic-bezier(.2,.8,.2,1) var(--d,0s) both}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}}
-.fade{animation:fade .8s ease-out var(--d,0s) both}
-@keyframes fade{from{opacity:0}}
-.tw{transform-box:fill-box;transform-origin:center;animation:tw 4s ease-in-out var(--d,0s) infinite}
-@keyframes tw{0%,100%{opacity:.35;transform:scale(.7) rotate(0deg)}50%{opacity:1;transform:scale(1) rotate(25deg)}}
-.gl{animation:gl 5s ease-in-out var(--d,0s) infinite}
-@keyframes gl{0%,100%{opacity:.12}50%{opacity:.9}}
-.live{animation:gl 2s ease-in-out infinite}
-.bar{transform-box:fill-box;transform-origin:bottom;animation:bar 3.2s ease-in-out var(--d) infinite}
-@keyframes bar{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}
-.dot{animation:gl 2.4s ease-in-out var(--d) infinite}
-.sig{animation:sig 2.4s ease-in-out var(--d) infinite}
-@keyframes sig{0%,100%{opacity:.25}40%{opacity:1}}
-.sweep{animation:sweep 9s ease-in-out 1.5s infinite}
-@keyframes sweep{0%{transform:translateX(0)}35%,100%{transform:translateX(1900px)}}</style>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="420" fill="url(#bg)"/>
-    <circle cx="1020.0" cy="0" r="540" fill="url(#blush)"/>
-    
-  </g>
-  <rect x="1.5" y="1.5" width="1197" height="417" rx="29" fill="none" stroke="url(#rg)" stroke-width="3"/>
-  <g class="in" style="--d:0.0s"><rect x="40" y="40" width="360" height="340" rx="24" fill="#2E1622" stroke="#6E3E52" stroke-width="1.5"/>
-  <rect class="bar" style="--d:0.0s" x="72" y="82" width="9" height="18" rx="3" fill="#F3A9BE" opacity="0.5"/><rect class="bar" style="--d:0.3s" x="86" y="74" width="9" height="26" rx="3" fill="#F3A9BE" opacity="0.65"/><rect class="bar" style="--d:0.6s" x="100" y="66" width="9" height="34" rx="3" fill="#F3A9BE" opacity="0.8"/><rect class="bar" style="--d:0.8999999999999999s" x="114" y="58" width="9" height="42" rx="3" fill="#F3A9BE" opacity="0.95"/>
-  <text x="72" y="152" class="serif" font-size="32" fill="#FBF4F1">Finance</text>
-  <path d="M72 170H368" stroke="url(#rg)" opacity=".5"/>
-  <text class="fade" style="--d:0.60s" x="72" y="210" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>FP&amp;A · budgeting</text>
-  <text class="fade" style="--d:0.72s" x="72" y="246" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Financial modelling</text>
-  <text class="fade" style="--d:0.84s" x="72" y="282" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Corporate finance</text>
-  <text class="fade" style="--d:0.96s" x="72" y="318" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Actuarial science · risk</text>
-  <text class="fade" style="--d:1.08s" x="72" y="354" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Accounting · audit · tax</text>
-  </g>
-  <g class="in" style="--d:0.2s"><rect x="420" y="40" width="360" height="340" rx="24" fill="#2E1622" stroke="#6E3E52" stroke-width="1.5"/>
-  <path d="M452 108L502 88" stroke="#C2577A" stroke-width="2" stroke-dasharray="3 4"/><circle class="dot" style="--d:0.0s" cx="452" cy="104" r="4.5" fill="#F3A9BE"/><circle class="dot" style="--d:0.35s" cx="464" cy="96" r="4.5" fill="#F3A9BE"/><circle class="dot" style="--d:0.7s" cx="474" cy="100" r="4.5" fill="#F3A9BE"/><circle class="dot" style="--d:1.0499999999999998s" cx="486" cy="88" r="4.5" fill="#F3A9BE"/><circle class="dot" style="--d:1.4s" cx="498" cy="84" r="4.5" fill="#F3A9BE"/>
-  <text x="452" y="152" class="serif" font-size="32" fill="#FBF4F1">Data Analytics</text>
-  <path d="M452 170H748" stroke="url(#rg)" opacity=".5"/>
-  <text class="fade" style="--d:0.80s" x="452" y="210" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Python</text>
-  <text class="fade" style="--d:0.92s" x="452" y="246" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Power BI · dashboards</text>
-  <text class="fade" style="--d:1.04s" x="452" y="282" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Advanced Excel</text>
-  <text class="fade" style="--d:1.16s" x="452" y="318" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Statistics</text>
-  <text class="fade" style="--d:1.28s" x="452" y="354" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Data visualisation</text>
-  </g>
-  <g class="in" style="--d:0.4s"><rect x="800" y="40" width="360" height="340" rx="24" fill="#2E1622" stroke="#6E3E52" stroke-width="1.5"/>
-  <path class="sig" style="--d:0.0s" d="M832 100L858 90" stroke="#F3A9BE" stroke-width="2"/><path class="sig" style="--d:0.4s" d="M832 80L858 90" stroke="#F3A9BE" stroke-width="2"/><path class="sig" style="--d:0.8s" d="M858 90L884 80" stroke="#F3A9BE" stroke-width="2"/><path class="sig" style="--d:1.2000000000000002s" d="M858 90L884 100" stroke="#F3A9BE" stroke-width="2"/><circle cx="832" cy="100" r="5" fill="url(#pearl)"/><circle cx="832" cy="80" r="5" fill="url(#pearl)"/><circle cx="858" cy="90" r="5" fill="url(#pearl)"/><circle cx="884" cy="80" r="5" fill="url(#pearl)"/><circle cx="884" cy="100" r="5" fill="url(#pearl)"/>
-  <text x="832" y="152" class="serif" font-size="32" fill="#FBF4F1">AI &amp; Forecasting</text>
-  <path d="M832 170H1128" stroke="url(#rg)" opacity=".5"/>
-  <text class="fade" style="--d:1.00s" x="832" y="210" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Time series forecasting</text>
-  <text class="fade" style="--d:1.12s" x="832" y="246" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>XGBoost</text>
-  <text class="fade" style="--d:1.24s" x="832" y="282" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Machine learning</text>
-  <text class="fade" style="--d:1.36s" x="832" y="318" font-size="20" font-family="Helvetica Neue,Segoe UI,Helvetica,Arial,sans-serif" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Predictive analytics</text>
-  </g>
+text{font-family:'SF Mono','Menlo','Consolas','Liberation Mono','Courier New',monospace}
+.in{animation:in .6s ease-out var(--d,0s) both}@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.fade{animation:fade .8s ease-out var(--d,0s) both}@keyframes fade{from{opacity:0}}
+.blink{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 3.6s ease-in-out var(--d,0s) infinite}
+@keyframes tw{0%,100%{opacity:.3;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1) rotate(30deg)}}
+.live{animation:live 1.6s ease-in-out infinite}@keyframes live{50%{opacity:.25}}
+</style>
+  <rect x="1" y="1" width="1198" height="398" rx="18" fill="#1A0E17" stroke="#3D2232" stroke-width="2"/><circle cx="1020" cy="40" r="600" fill="url(#neb)"/><rect x="1" y="1" width="1198" height="398" rx="18" fill="url(#scan)"/><path d="M1 46H1199" stroke="#3D2232" stroke-width="1.5"/><circle cx="26" cy="24" r="6.5" fill="#FF6FAE"/><circle cx="48" cy="24" r="6.5" fill="#FFB892"/><circle cx="70" cy="24" r="6.5" fill="#C9A9F5"/><text x="96" y="29" font-size="14" letter-spacing="1.5" fill="#A27D90">SKILLS  ·  WATCHLISTS</text><text x="1176" y="29" text-anchor="end" font-size="14" font-weight="700" letter-spacing="1" fill="#FFB892">SKLS &lt;GO></text>
+  <rect x="24" y="66" width="372" height="312" rx="12" fill="#231320" stroke="#3D2232"/><text x="44" y="98" font-size="15" font-weight="700" letter-spacing="1.5" fill="#FF6FAE">FINANCE</text><path d="M44 112H376" stroke="#3D2232"/>
+  <g class="in" style="--d:0.30s"><text x="44" y="144" font-size="15" font-weight="700" fill="#FFB892">FPA</text><text x="114" y="144" font-size="15" fill="#FBE9F0">FP&amp;A · budgeting</text><text class="live" style="animation-delay:0.00s" x="376" y="144" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:0.40s"><text x="44" y="182" font-size="15" font-weight="700" fill="#FFB892">FMOD</text><text x="114" y="182" font-size="15" fill="#FBE9F0">Financial modelling</text><text class="live" style="animation-delay:0.27s" x="376" y="182" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:0.50s"><text x="44" y="220" font-size="15" font-weight="700" fill="#FFB892">CORP</text><text x="114" y="220" font-size="15" fill="#FBE9F0">Corporate finance</text><text class="live" style="animation-delay:0.54s" x="376" y="220" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:0.60s"><text x="44" y="258" font-size="15" font-weight="700" fill="#FFB892">ACT</text><text x="114" y="258" font-size="15" fill="#FBE9F0">Actuarial science</text><text class="live" style="animation-delay:0.81s" x="376" y="258" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:0.70s"><text x="44" y="296" font-size="15" font-weight="700" fill="#FFB892">RISK</text><text x="114" y="296" font-size="15" fill="#FBE9F0">Financial risk</text><text class="live" style="animation-delay:1.08s" x="376" y="296" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:0.80s"><text x="44" y="334" font-size="15" font-weight="700" fill="#FFB892">ACCT</text><text x="114" y="334" font-size="15" fill="#FBE9F0">Accounting · audit · tax</text><text class="live" style="animation-delay:1.35s" x="376" y="334" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <rect x="412" y="66" width="372" height="312" rx="12" fill="#231320" stroke="#3D2232"/><text x="432" y="98" font-size="15" font-weight="700" letter-spacing="1.5" fill="#FF6FAE">DATA ANALYTICS</text><path d="M432 112H764" stroke="#3D2232"/>
+  <g class="in" style="--d:0.50s"><text x="432" y="144" font-size="15" font-weight="700" fill="#FFB892">PY</text><text x="502" y="144" font-size="15" fill="#FBE9F0">Python</text><text class="live" style="animation-delay:1.35s" x="764" y="144" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:0.60s"><text x="432" y="182" font-size="15" font-weight="700" fill="#FFB892">PBI</text><text x="502" y="182" font-size="15" fill="#FBE9F0">Power BI</text><text class="live" style="animation-delay:1.62s" x="764" y="182" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:0.70s"><text x="432" y="220" font-size="15" font-weight="700" fill="#FFB892">XLS</text><text x="502" y="220" font-size="15" fill="#FBE9F0">Advanced Excel</text><text class="live" style="animation-delay:1.89s" x="764" y="220" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:0.80s"><text x="432" y="258" font-size="15" font-weight="700" fill="#FFB892">STAT</text><text x="502" y="258" font-size="15" fill="#FBE9F0">Statistics</text><text class="live" style="animation-delay:2.16s" x="764" y="258" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:0.90s"><text x="432" y="296" font-size="15" font-weight="700" fill="#FFB892">VIZ</text><text x="502" y="296" font-size="15" fill="#FBE9F0">Data visualisation</text><text class="live" style="animation-delay:2.43s" x="764" y="296" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <rect x="800" y="66" width="372" height="312" rx="12" fill="#231320" stroke="#3D2232"/><text x="820" y="98" font-size="15" font-weight="700" letter-spacing="1.5" fill="#FF6FAE">AI &amp; FORECASTING</text><path d="M820 112H1152" stroke="#3D2232"/>
+  <g class="in" style="--d:0.70s"><text x="820" y="144" font-size="15" font-weight="700" fill="#FFB892">TS</text><text x="890" y="144" font-size="15" fill="#FBE9F0">Time series</text><text class="live" style="animation-delay:2.70s" x="1152" y="144" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:0.80s"><text x="820" y="182" font-size="15" font-weight="700" fill="#FFB892">XGB</text><text x="890" y="182" font-size="15" fill="#FBE9F0">XGBoost</text><text class="live" style="animation-delay:2.97s" x="1152" y="182" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:0.90s"><text x="820" y="220" font-size="15" font-weight="700" fill="#FFB892">ML</text><text x="890" y="220" font-size="15" fill="#FBE9F0">Machine learning</text><text class="live" style="animation-delay:3.24s" x="1152" y="220" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
+  <g class="in" style="--d:1.00s"><text x="820" y="258" font-size="15" font-weight="700" fill="#FFB892">PRED</text><text x="890" y="258" font-size="15" fill="#FBE9F0">Predictive analytics</text><text class="live" style="animation-delay:3.51s" x="1152" y="258" text-anchor="end" font-size="15" fill="#F7A8C4">♡</text></g>
 </svg>

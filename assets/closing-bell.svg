@@ -1,51 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
-  <title id="t">Let's talk</title>
-  <desc id="d">Open to an end-of-studies internship (PFE) or a first role in finance, risk and data. Contact links are below.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FCE8EE"/><stop offset="1" stop-color="#F6DCE2"/>
-    </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="card"><rect width="1200" height="260" rx="32"/></clipPath>
-    <clipPath id="sig"><rect x="760" y="170" width="0" height="60"><animate attributeName="width" from="0" to="400" dur="1.6s" begin="1s" fill="freeze"/></rect></clipPath>
-    <style>
-      .serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
-      .sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
-      .in{animation:rise .8s ease-out both}
-      .d1{animation-delay:.1s}.d2{animation-delay:.35s}
-      @keyframes rise{from{opacity:0;transform:translateY(10px)}}
-      .blink{animation:b 1.8s ease-in-out infinite}
-      @keyframes b{50%{opacity:.25}}
-      .tw{transform-box:fill-box;transform-origin:center;animation:tw 3s ease-in-out infinite}
-      @keyframes tw{0%,100%{opacity:.3;transform:scale(.7) rotate(0deg)}50%{opacity:1;transform:scale(1) rotate(20deg)}}
-      .sweep{animation:sw 6s ease-in-out 2s infinite}
-      @keyframes sw{0%{transform:translateX(-400px)}40%,100%{transform:translateX(1400px)}}
-    </style>
-  </defs>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="260" fill="url(#bg)"/>
-    <!-- a soft light sweeps across the card every few seconds -->
-    <g transform="skewX(-20)"><rect class="sweep" x="0" y="0" width="260" height="260" fill="url(#shine)"/></g>
-  </g>
-  <rect x="1.5" y="1.5" width="1197" height="257" rx="31" fill="none" stroke="#E7B7C3" stroke-width="3"/>
-
-  <g class="in d1">
-    <text x="64" y="74" class="sans" font-size="18" letter-spacing="4" fill="#C2577A">LET’S TALK</text>
-    <circle class="blink" cx="806" cy="68" r="7" fill="#C2577A"/>
-    <text x="1136" y="74" class="sans" font-size="18" letter-spacing="3" fill="#3B1F2B" text-anchor="end">OPEN TO OPPORTUNITIES</text>
-  </g>
-  <g class="in d2">
-    <text x="64" y="146" class="serif" font-size="54" fill="#3B1F2B">Ready to <tspan font-style="italic" fill="#C2577A">work together?</tspan></text>
-    <text x="64" y="194" class="sans" font-size="22" fill="#6E4A5C">PFE internship · first role in finance, risk &amp; data</text>
-  </g>
-  <!-- signature writes itself left to right -->
-  <text clip-path="url(#sig)" x="1136" y="218" class="serif" font-size="32" font-style="italic" fill="#B76E79" text-anchor="end">— Fatima Zahrae</text>
-
-  <path class="tw" d="M1090 120 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z" fill="#E8A0B4"/>
-  <path class="tw" style="animation-delay:1.2s" d="M1150 160 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#C98B5E"/>
-  <path class="tw" style="animation-delay:2.1s" d="M640 100 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" fill="#C2577A"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="t d">
+  <title id="t">Open to PFE and opportunities</title>
+  <desc id="d">A market line that settles into a steady trend, next to the message: open to PFE and opportunities in finance, risk and data.</desc>
+  <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7C3D2"/><stop offset=".5" stop-color="#C98B9A"/><stop offset="1" stop-color="#F3A9BE"/></linearGradient>
+    <radialGradient id="blush" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F3A9BE" stop-opacity=".22"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pearl" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#F7E6EA"/><stop offset="1" stop-color="#D9B8C4"/></radialGradient>
+    <clipPath id="cc"><rect width="1200" height="240" rx="31"/></clipPath><style>
+    .serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
+    .sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
+    .draw{stroke-dasharray:640;animation:draw 3s cubic-bezier(.4,0,.2,1) .3s both}
+    @keyframes draw{from{stroke-dashoffset:640}}
+    .end{animation:fade .6s ease-out 3.2s both}
+    @keyframes fade{from{opacity:0}}
+  </style></defs>
+  <rect x="1.5" y="1.5" width="1197" height="237" rx="31" fill="#2A1520"/><g clip-path="url(#cc)"><circle cx="80" cy="240" r="220" fill="url(#blush)"/></g><rect x="1.5" y="1.5" width="1197" height="237" rx="31" fill="none" stroke="url(#rg)" stroke-width="3"/>
+  <path d="M1160 48 l3.6 8.4 8.4 3.6 -8.4 3.6 -3.6 8.4 -3.6 -8.4 -8.4 -3.6 8.4 -3.6z" fill="#F3A9BE"/><path d="M690 192 l2.4 5.6 5.6 2.4 -5.6 2.4 -2.4 5.6 -2.4 -5.6 -5.6 -2.4 5.6 -2.4z" fill="#F7C3D2"/>
+  <text x="60" y="104" class="serif" font-size="44" fill="#FBF4F1">Open to <tspan font-style="italic" fill="#F3A9BE">PFE &amp; opportunities</tspan></text>
+  <text x="60" y="150" class="sans" font-size="20" fill="#D9B8C4">Finance · Risk · Data · Forecasting</text>
+  <text x="60" y="196" class="serif" font-size="24" font-style="italic" fill="#F3A9BE">— Fatima Zahrae ♡</text>
+  <!-- a volatile line that settles into a steady trend -->
+  <path class="draw" d="M720 150 L750 96 L778 170 L806 104 L834 150 L862 116 L890 140 L918 124 L946 134 L974 126 L1004 128 L1034 124 L1064 120 L1094 116 L1130 112" fill="none" stroke="#F3A9BE" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="end" cx="1130" cy="112" r="6" fill="#F3A9BE" stroke="#2A1520" stroke-width="3"/>
 </svg>

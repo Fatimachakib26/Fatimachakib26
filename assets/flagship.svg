@@ -1,78 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
-  <title id="t">Featured project: AI-driven FP&amp;A Forecasting</title>
-  <desc id="d">Internship project at Expleo Group. Forecasting monthly revenue to help finance teams prepare budgets. Pipeline: data preparation, time series analysis, XGBoost modelling, dashboard and report. Stack: Python, XGBoost, Time Series, Power BI. The chart is illustrative, not real data.</desc>
-  <defs>
-    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#E8A0B4" stop-opacity=".35"/><stop offset="1" stop-color="#E8A0B4" stop-opacity=".1"/>
-    </linearGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#F7B8CA"/><stop offset="1" stop-color="#F7B8CA" stop-opacity="0"/></radialGradient>
-    <path id="act" d="M628 344 L664 330 L700 338 L736 312 L772 320 L808 292 L844 300 L880 270 L916 282"/>
-    <path id="fcst" d="M916 282 L952 268 L988 280 L1024 246 L1060 258 L1096 224"/>
-    <style>
-      .serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
-      .sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
-      .h{stroke-dasharray:700;animation:d 2.4s ease-out both}
-      .f{animation:o .8s ease-out 2.3s both}
-      .s{animation:o .5s ease-out both}
-      @keyframes d{from{stroke-dashoffset:700}}
-      @keyframes o{from{opacity:0}}
-      .breathe{animation:o .8s ease-out 2.3s both, br 4s ease-in-out 3.1s infinite}
-      @keyframes br{50%{opacity:.55}}
-      .halo{transform-box:fill-box;transform-origin:center;animation:hl 2.8s ease-out 2.6s infinite}
-      @keyframes hl{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(2.8)}}
-      .step{animation:st 6s ease-in-out infinite}
-      @keyframes st{0%,22%{fill:#F3A9BE;fill-opacity:.25}30%,100%{fill-opacity:0}}
-    </style>
-  </defs>
-  <rect x="1.5" y="1.5" width="1197" height="437" rx="32" fill="#3B1F2B"/>
-  <text x="64" y="70" class="sans" font-size="13" letter-spacing="3.5" fill="#F3A9BE">FEATURED PROJECT</text>
-  <text x="1136" y="70" class="sans" font-size="13" letter-spacing="2" fill="#B48A9C" text-anchor="end">Expleo Group · internship · 2026</text>
-
-  <text x="64" y="128" class="serif" font-size="40" fill="#FFF5F7">AI-driven <tspan font-style="italic" fill="#F3A9BE">FP&amp;A</tspan> Forecasting</text>
-  <g class="sans" font-size="16" fill="#E9CDD6">
-    <text x="64" y="170">Forecast monthly revenue so finance teams can</text>
-    <text x="64" y="194">build budgets earlier and catch gaps sooner.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">AI-driven FP&amp;A Forecasting — pipeline</title>
+  <desc id="d">Five steps: data, trend and seasonality analysis, XGBoost model, forecast, dashboard.</desc>
+  <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7C3D2"/><stop offset=".5" stop-color="#C98B9A"/><stop offset="1" stop-color="#F3A9BE"/></linearGradient>
+    <radialGradient id="blush" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F3A9BE" stop-opacity=".22"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pearl" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#F7E6EA"/><stop offset="1" stop-color="#D9B8C4"/></radialGradient>
+    <clipPath id="cc"><rect width="1200" height="300" rx="31"/></clipPath><style>
+    .sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
+    .serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
+    .node{animation:lit 10s ease-in-out infinite}
+    @keyframes lit{0%,100%{fill:#3A1C2B;stroke:#6E3E52}4%,18%{fill:#5A2A3E;stroke:#F3A9BE}24%{fill:#3A1C2B;stroke:#6E3E52}}
+    .lbl{fill:#D9B8C4;animation:lbl 10s ease-in-out infinite}
+    @keyframes lbl{0%,100%{fill:#D9B8C4}4%,18%{fill:#FFFFFF}24%{fill:#D9B8C4}}
+  </style></defs>
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="31" fill="#2A1520"/><g clip-path="url(#cc)"><circle cx="1120" cy="20" r="220" fill="url(#blush)"/></g><rect x="1.5" y="1.5" width="1197" height="297" rx="31" fill="none" stroke="url(#rg)" stroke-width="3"/>
+  <path d="M1120 56 l4.2 9.8 9.8 4.2 -9.8 4.2 -4.2 9.8 -4.2 -9.8 -9.8 -4.2 9.8 -4.2z" fill="#F3A9BE"/><path d="M1086 90 l2.4 5.6 5.6 2.4 -5.6 2.4 -2.4 5.6 -2.4 -5.6 -5.6 -2.4 5.6 -2.4z" fill="#F7C3D2"/><circle cx="960" cy="96" r="6.0" fill="url(#pearl)"/><circle cx="976" cy="99" r="5.4" fill="url(#pearl)"/><circle cx="992" cy="96" r="4.8" fill="url(#pearl)"/><circle cx="1008" cy="99" r="4.2" fill="url(#pearl)"/><circle cx="1024" cy="96" r="3.6" fill="url(#pearl)"/>
+  <text x="60" y="66" class="sans" font-size="16" letter-spacing="4" fill="#F3A9BE">FEATURED PROJECT · EXPLEO GROUP</text>
+  <text x="60" y="104" class="serif" font-size="34" fill="#FBF4F1">AI-driven <tspan font-style="italic" fill="#F3A9BE">FP&amp;A</tspan> Forecasting</text>
+  <g class="sans" text-anchor="middle">
+    <rect class="node" style="animation-delay:0s" x="60" y="132" width="184" height="120" rx="20" fill="#3A1C2B" stroke="#6E3E52" stroke-width="2"/>
+    <text x="152.0" y="166" font-size="13" letter-spacing="2.5" fill="#C2577A">01</text>
+    <text class="lbl" style="animation-delay:0s" x="152.0" y="214" font-size="20">Data</text><rect class="node" style="animation-delay:2s" x="284" y="132" width="184" height="120" rx="20" fill="#3A1C2B" stroke="#6E3E52" stroke-width="2"/>
+    <text x="376.0" y="166" font-size="13" letter-spacing="2.5" fill="#C2577A">02</text>
+    <text class="lbl" style="animation-delay:2s" x="376.0" y="204" font-size="20">Trend &amp;</text><text class="lbl" style="animation-delay:2s" x="376.0" y="230" font-size="20">seasonality</text><rect class="node" style="animation-delay:4s" x="508" y="132" width="184" height="120" rx="20" fill="#3A1C2B" stroke="#6E3E52" stroke-width="2"/>
+    <text x="600.0" y="166" font-size="13" letter-spacing="2.5" fill="#C2577A">03</text>
+    <text class="lbl" style="animation-delay:4s" x="600.0" y="214" font-size="20">XGBoost</text><rect class="node" style="animation-delay:6s" x="732" y="132" width="184" height="120" rx="20" fill="#3A1C2B" stroke="#6E3E52" stroke-width="2"/>
+    <text x="824.0" y="166" font-size="13" letter-spacing="2.5" fill="#C2577A">04</text>
+    <text class="lbl" style="animation-delay:6s" x="824.0" y="214" font-size="20">Forecast</text><rect class="node" style="animation-delay:8s" x="956" y="132" width="184" height="120" rx="20" fill="#3A1C2B" stroke="#6E3E52" stroke-width="2"/>
+    <text x="1048.0" y="166" font-size="13" letter-spacing="2.5" fill="#C2577A">05</text>
+    <text class="lbl" style="animation-delay:8s" x="1048.0" y="214" font-size="20">Dashboard</text>
   </g>
-
-  <!-- pipeline steps -->
-  <g class="sans">
-    <g class="s" style="animation-delay:.2s">
-      <circle class="step" style="animation-delay:0s" cx="80" cy="244" r="16" fill="#F3A9BE" fill-opacity="0" stroke="#F3A9BE" stroke-width="2"/><text x="80" y="249" text-anchor="middle" font-size="12" font-weight="700" fill="#F3A9BE">01</text>
-      <text x="110" y="241" font-size="14" font-weight="700" fill="#FFF5F7">Data preparation</text><text x="110" y="259" font-size="13" fill="#C9A7B5">structure historical financials</text>
-    </g>
-    <g class="s" style="animation-delay:.4s">
-      <circle class="step" style="animation-delay:1.5s" cx="80" cy="292" r="16" fill="#F3A9BE" fill-opacity="0" stroke="#F3A9BE" stroke-width="2"/><text x="80" y="297" text-anchor="middle" font-size="12" font-weight="700" fill="#F3A9BE">02</text>
-      <text x="110" y="289" font-size="14" font-weight="700" fill="#FFF5F7">Time series analysis</text><text x="110" y="307" font-size="13" fill="#C9A7B5">trend, seasonality, monthly dynamics</text>
-    </g>
-    <g class="s" style="animation-delay:.6s">
-      <circle class="step" style="animation-delay:3s" cx="80" cy="340" r="16" fill="#F3A9BE" fill-opacity="0" stroke="#F3A9BE" stroke-width="2"/><text x="80" y="345" text-anchor="middle" font-size="12" font-weight="700" fill="#F3A9BE">03</text>
-      <text x="110" y="337" font-size="14" font-weight="700" fill="#FFF5F7">XGBoost model</text><text x="110" y="355" font-size="13" fill="#C9A7B5">predictive modelling &amp; evaluation</text>
-    </g>
-    <g class="s" style="animation-delay:.8s">
-      <circle cx="80" cy="388" r="16" fill="#F3A9BE"/><text x="80" y="393" text-anchor="middle" font-size="12" font-weight="700" fill="#3B1F2B">04</text>
-      <text x="110" y="385" font-size="14" font-weight="700" fill="#FFF5F7">Decision layer</text><text x="110" y="403" font-size="13" fill="#C9A7B5">dashboard + report, read the FP&amp;A way</text>
-    </g>
-  </g>
-
-  <!-- chart panel -->
-  <rect x="600" y="104" width="536" height="300" rx="22" fill="#4A2836"/>
-  <text x="628" y="138" class="sans" font-size="12" letter-spacing="2.5" fill="#C9A7B5">ILLUSTRATIVE DATA</text>
-  <g class="sans" font-size="12" fill="#C9A7B5">
-    <rect x="924" y="128" width="16" height="3" rx="1.5" fill="#FFF5F7"/><text x="946" y="133">actual</text>
-    <rect x="1010" y="128" width="16" height="3" rx="1.5" fill="#F3A9BE"/><text x="1032" y="133">forecast</text>
-  </g>
-  <g stroke="#5E3646" stroke-width="1"><path d="M628 190H1110M628 250H1110M628 310H1110M628 370H1110"/></g>
-  <path class="h" d="M628 344 L664 330 L700 338 L736 312 L772 320 L808 292 L844 300 L880 270 L916 282" fill="none" stroke="#FFF5F7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="breathe" d="M916 282 L952 252 L988 262 L1024 226 L1060 236 L1096 200 L1096 250 L1060 280 L1024 268 L988 298 L952 286 Z" fill="url(#band)"/>
-  <path class="f" d="M916 282 L952 268 L988 280 L1024 246 L1060 258 L1096 224" fill="none" stroke="#F3A9BE" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="f" d="M916 160V378" stroke="#9C6B87" stroke-dasharray="3 5"/>
-  <text class="f sans" x="922" y="172" font-size="11" letter-spacing="1.5" fill="#C9A7B5">budget horizon →</text>
-  <g class="sans" font-size="11" fill="#9C7A8A" letter-spacing="1">
-    <text x="628" y="392">JAN</text><text x="772" y="392" text-anchor="middle">MAY</text><text x="916" y="392" text-anchor="middle">SEP</text><text x="1096" y="392" text-anchor="end">FEB</text>
-  </g>
-  <circle r="8" fill="url(#glow)" opacity="0"><animateMotion dur="4s" begin="2.6s" repeatCount="indefinite"><mpath href="#act"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="4s" begin="2.6s" repeatCount="indefinite"/></circle>
-  <circle r="6" fill="url(#glow)" opacity="0"><animateMotion dur="4s" begin="4.6s" repeatCount="indefinite"><mpath href="#act"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="4s" begin="4.6s" repeatCount="indefinite"/></circle>
-  <circle r="7" fill="url(#glow)" opacity="0"><animateMotion dur="3s" begin="3.2s" repeatCount="indefinite"><mpath href="#fcst"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="3s" begin="3.2s" repeatCount="indefinite"/></circle>
-  <circle class="halo" cx="916" cy="282" r="7" fill="none" stroke="#F3A9BE" stroke-width="2"/>
-  <circle class="f" cx="916" cy="282" r="7" fill="#F3A9BE" stroke="#3B1F2B" stroke-width="3"/>
+  <path d="M250 192H278M271 185l7 7-7 7 M474 192H502M495 185l7 7-7 7 M698 192H726M719 185l7 7-7 7 M922 192H950M943 185l7 7-7 7" fill="none" stroke="#6E3E52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Fatima Zahrae Chakib — Finance × AI. Fifth-year Financial Engineering student at EMSI Tangier."/>
+<img src="assets/hero.svg" width="100%" alt="Fatima Zahrae Chakib — Financial Engineering, AI and Data Analytics. From data to decisions."/>
 
 ### Financial Engineering & Artificial Intelligence | Actuarial Science & Finance
 **Data-Driven Strategy · Risk Intelligence · Financial Modeling**
@@ -14,7 +14,7 @@
 ## 🎀 Featured project: AI-driven FP&A Forecasting
 *Expleo Group · Financial Engineering & AI internship · July–August 2026*
 
-<img src="assets/flagship.svg" width="100%" alt="AI-driven FP&A Forecasting: pipeline from data preparation to time series analysis, XGBoost modelling and a decision dashboard. The chart is illustrative, not real data."/>
+<img src="assets/flagship.svg" width="100%" alt="Pipeline: data, trend and seasonality analysis, XGBoost, forecast, dashboard."/>
 
 | | |
 |---|---|
@@ -38,12 +38,13 @@ An **end-of-studies internship (PFE)** or a **first role** in:
 
 ## 🧰 Skills
 
-| Applied in internships | Studied in depth |
-|---|---|
-| FP&A forecasting · Python · XGBoost · time series *(Expleo)* | Actuarial science · insurance risk |
-| Financial & tax analysis · audit *(DGI)* | Corporate finance · financial modelling |
-| Accounting · audit · financial advisory *(Cabinet BRIMOU)* | Risk management · statistics |
-| Advanced Excel · Power BI | Business strategy · managerial accounting |
+| 💰 Finance | 📊 Data Analytics | 🤖 AI & Forecasting |
+|---|---|---|
+| FP&A · budgeting | Python | Time series forecasting |
+| Financial modelling & analysis | Power BI · dashboards | XGBoost |
+| Corporate finance | Advanced Excel | Machine learning |
+| Actuarial science · risk | Statistics | Predictive analytics |
+| Accounting · audit · tax | Data visualisation | |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
@@ -67,7 +68,7 @@ An **end-of-studies internship (PFE)** or a **first role** in:
 
 <div align="center">
 
-<img src="assets/closing-bell.svg" width="100%" alt="Open to internships, PFE and a first role in finance, risk and data."/>
+<img src="assets/closing-bell.svg" width="100%" alt="Open to PFE and opportunities in finance, risk, data and forecasting."/>
 
 <a href="https://www.linkedin.com/in/fatima-zahrae-chakib-676517253/"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn"/></a>
 &nbsp;

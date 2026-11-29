@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1260" viewBox="0 0 600 1260" role="img" aria-labelledby="t d">
+  <title id="t">Skills</title>
+  <desc id="d">Finance: FP&amp;A · budgeting, Financial modelling, Corporate finance, Actuarial science · risk, Accounting · audit · tax; Data Analytics: Python, Power BI · dashboards, Advanced Excel, Statistics, Data visualisation; AI &amp; Forecasting: Time series forecasting, XGBoost, Machine learning, Predictive analytics</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#24111B"/><stop offset="1" stop-color="#341827"/></linearGradient>
+    <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7C3D2"/><stop offset=".5" stop-color="#C98B9A"/><stop offset="1" stop-color="#F3A9BE"/></linearGradient>
+    <linearGradient id="rgh" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0"><stop offset="0" stop-color="#F3A9BE" stop-opacity="0"/><stop offset=".5" stop-color="#F3A9BE"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></linearGradient>
+    <radialGradient id="blush"><stop offset="0" stop-color="#F3A9BE" stop-opacity=".20"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pearl" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#F7E6EA"/><stop offset="1" stop-color="#D9B8C4"/></radialGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".3" stop-color="#F7C3D2"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <clipPath id="card"><rect width="600" height="1260" rx="30"/></clipPath>
+    
+  </defs>
+  <style>
+.serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
+.sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
+.in{animation:rise .8s cubic-bezier(.2,.8,.2,1) var(--d,0s) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.fade{animation:fade .8s ease-out var(--d,0s) both}
+@keyframes fade{from{opacity:0}}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 4s ease-in-out var(--d,0s) infinite}
+@keyframes tw{0%,100%{opacity:.35;transform:scale(.7) rotate(0deg)}50%{opacity:1;transform:scale(1) rotate(25deg)}}
+.gl{animation:gl 5s ease-in-out var(--d,0s) infinite}
+@keyframes gl{0%,100%{opacity:.12}50%{opacity:.9}}
+.live{animation:gl 2s ease-in-out infinite}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:bar 3.2s ease-in-out var(--d) infinite}
+@keyframes bar{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}
+.dot{animation:gl 2.4s ease-in-out var(--d) infinite}
+.sig{animation:sig 2.4s ease-in-out var(--d) infinite}
+@keyframes sig{0%,100%{opacity:.25}40%{opacity:1}}
+.sweep{animation:sweep 9s ease-in-out 1.5s infinite}
+@keyframes sweep{0%{transform:translateX(0)}35%,100%{transform:translateX(1300px)}}</style>
+  <g clip-path="url(#card)">
+    <rect width="600" height="1260" fill="url(#bg)"/>
+    <circle cx="510.0" cy="0" r="567" fill="url(#blush)"/>
+    
+  </g>
+  <rect x="1.5" y="1.5" width="597" height="1257" rx="29" fill="none" stroke="url(#rg)" stroke-width="3"/>
+  <g class="in" style="--d:0.0s"><rect x="30" y="30" width="540" height="380" rx="24" fill="#2E1622" stroke="#6E3E52" stroke-width="1.5"/>
+  <rect class="bar" style="--d:0.0s" x="66" y="78" width="9" height="18" rx="3" fill="#F3A9BE" opacity="0.5"/><rect class="bar" style="--d:0.3s" x="80" y="70" width="9" height="26" rx="3" fill="#F3A9BE" opacity="0.65"/><rect class="bar" style="--d:0.6s" x="94" y="62" width="9" height="34" rx="3" fill="#F3A9BE" opacity="0.8"/><rect class="bar" style="--d:0.8999999999999999s" x="108" y="54" width="9" height="42" rx="3" fill="#F3A9BE" opacity="0.95"/>
+  <text x="66" y="154" class="serif" font-size="40" fill="#FBF4F1">Finance</text>
+  <path d="M66 176H534" stroke="url(#rg)" opacity=".5"/>
+  <text class="fade sans" style="--d:0.60s" x="66" y="222" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>FP&amp;A · budgeting</text>
+  <text class="fade sans" style="--d:0.72s" x="66" y="264" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Financial modelling</text>
+  <text class="fade sans" style="--d:0.84s" x="66" y="306" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Corporate finance</text>
+  <text class="fade sans" style="--d:0.96s" x="66" y="348" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Actuarial science · risk</text>
+  <text class="fade sans" style="--d:1.08s" x="66" y="390" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Accounting · audit · tax</text>
+  </g>
+  <g class="in" style="--d:0.2s"><rect x="30" y="440" width="540" height="380" rx="24" fill="#2E1622" stroke="#6E3E52" stroke-width="1.5"/>
+  <path d="M66 514L116 494" stroke="#C2577A" stroke-width="2" stroke-dasharray="3 4"/><circle class="dot" style="--d:0.0s" cx="66" cy="510" r="4.5" fill="#F3A9BE"/><circle class="dot" style="--d:0.35s" cx="78" cy="502" r="4.5" fill="#F3A9BE"/><circle class="dot" style="--d:0.7s" cx="88" cy="506" r="4.5" fill="#F3A9BE"/><circle class="dot" style="--d:1.0499999999999998s" cx="100" cy="494" r="4.5" fill="#F3A9BE"/><circle class="dot" style="--d:1.4s" cx="112" cy="490" r="4.5" fill="#F3A9BE"/>
+  <text x="66" y="564" class="serif" font-size="40" fill="#FBF4F1">Data Analytics</text>
+  <path d="M66 586H534" stroke="url(#rg)" opacity=".5"/>
+  <text class="fade sans" style="--d:0.60s" x="66" y="632" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Python</text>
+  <text class="fade sans" style="--d:0.72s" x="66" y="674" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Power BI · dashboards</text>
+  <text class="fade sans" style="--d:0.84s" x="66" y="716" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Advanced Excel</text>
+  <text class="fade sans" style="--d:0.96s" x="66" y="758" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Statistics</text>
+  <text class="fade sans" style="--d:1.08s" x="66" y="800" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Data visualisation</text>
+  </g>
+  <g class="in" style="--d:0.4s"><rect x="30" y="850" width="540" height="380" rx="24" fill="#2E1622" stroke="#6E3E52" stroke-width="1.5"/>
+  <path class="sig" style="--d:0.0s" d="M66 916L92 906" stroke="#F3A9BE" stroke-width="2"/><path class="sig" style="--d:0.4s" d="M66 896L92 906" stroke="#F3A9BE" stroke-width="2"/><path class="sig" style="--d:0.8s" d="M92 906L118 896" stroke="#F3A9BE" stroke-width="2"/><path class="sig" style="--d:1.2000000000000002s" d="M92 906L118 916" stroke="#F3A9BE" stroke-width="2"/><circle cx="66" cy="916" r="5" fill="url(#pearl)"/><circle cx="66" cy="896" r="5" fill="url(#pearl)"/><circle cx="92" cy="906" r="5" fill="url(#pearl)"/><circle cx="118" cy="896" r="5" fill="url(#pearl)"/><circle cx="118" cy="916" r="5" fill="url(#pearl)"/>
+  <text x="66" y="974" class="serif" font-size="40" fill="#FBF4F1">AI &amp; Forecasting</text>
+  <path d="M66 996H534" stroke="url(#rg)" opacity=".5"/>
+  <text class="fade sans" style="--d:0.60s" x="66" y="1042" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Time series forecasting</text>
+  <text class="fade sans" style="--d:0.72s" x="66" y="1084" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>XGBoost</text>
+  <text class="fade sans" style="--d:0.84s" x="66" y="1126" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Machine learning</text>
+  <text class="fade sans" style="--d:0.96s" x="66" y="1168" font-size="26" fill="#D9B8C4"><tspan fill="#F3A9BE">✦ </tspan>Predictive analytics</text>
+  </g>
+</svg>

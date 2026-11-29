@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+  <title id="t">Case study: how the FP&amp;A forecast works</title>
+  <desc id="d">Financial Engineering, AI and Data Analytics. A three-step flow: financial data, predictive model, decision. A chart shows history as a solid line and a forecast as a dashed line with an uncertainty band; the chart is illustrative. Tools: Python, Forecasting, Risk, Power BI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A1520"/>
+      <stop offset="1" stop-color="#3A1C2B"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3A9BE" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#F3A9BE" stop-opacity=".08"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".3" stop-color="#F7C3D2"/>
+      <stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7C3D2"/><stop offset=".5" stop-color="#C98B9A"/><stop offset="1" stop-color="#F3A9BE"/></linearGradient>
+    <radialGradient id="blush" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F3A9BE" stop-opacity=".22"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pearl" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#F7E6EA"/><stop offset="1" stop-color="#D9B8C4"/></radialGradient>
+    <clipPath id="card"><rect width="1200" height="520" rx="32"/></clipPath>
+    <!-- history then forecast: the cursor follows this full path -->
+    <path id="hist" d="M780 372 L815 356 L850 364 L885 332 L920 340 L955 308 L990 316 L1020 286"/>
+    <path id="full" d="M780 372 L815 356 L850 364 L885 332 L920 340 L955 308 L990 316 L1020 286 L1055 268 L1090 252 L1124 228"/>
+    <style>
+      .serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
+      .sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
+      /* 1. history draws left to right, then the forecast appears */
+      .draw{stroke-dasharray:420;animation:draw 2.2s cubic-bezier(.4,0,.2,1) .3s both}
+      .fc{animation:fade .8s ease-out 2.5s both}
+      @keyframes draw{from{stroke-dashoffset:420}}
+      @keyframes fade{from{opacity:0}}
+      /* 3. flow steps light up one after another (6s loop) */
+      .node{animation:lit 6s ease-in-out infinite}
+      .n2{animation-delay:2s}.n3{animation-delay:4s}
+      @keyframes lit{0%,100%{fill:#3A1C2B;stroke:#6E3E52}8%,30%{fill:#5A2A3E;stroke:#F3A9BE}38%{fill:#3A1C2B;stroke:#6E3E52}}
+      .lbl{animation:lbl 6s ease-in-out infinite}
+      @keyframes lbl{0%,100%{fill:#D9B8C4}8%,30%{fill:#FFFFFF}38%{fill:#D9B8C4}}
+      /* 5. discreet pulse on the forecast point */
+      .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-out 3.3s infinite}
+      @keyframes pulse{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="520" fill="url(#bg)"/>
+    <circle cx="1150" cy="-20" r="300" fill="url(#blush)"/><circle cx="90" cy="540" r="260" fill="url(#blush)"/><circle cx="560" cy="60" r="180" fill="url(#blush)" opacity=".6"/>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="517" rx="31" fill="none" stroke="url(#rg)" stroke-width="3"/>
+
+  <!-- left: identity, static -->
+  <text x="60" y="96" class="sans" font-size="16" letter-spacing="4" fill="#F3A9BE">CASE STUDY</text>
+  <circle cx="228" cy="90" r="6.0" fill="url(#pearl)"/><circle cx="244" cy="93" r="5.4" fill="url(#pearl)"/><circle cx="260" cy="90" r="4.8" fill="url(#pearl)"/><circle cx="276" cy="93" r="4.2" fill="url(#pearl)"/><circle cx="292" cy="90" r="3.6" fill="url(#pearl)"/>
+  <text x="60" y="172" class="serif" font-size="58" fill="#FBF4F1">How the</text>
+  <text x="60" y="238" class="serif" font-size="58" fill="#FBF4F1">forecast <tspan font-style="italic" fill="#F3A9BE">works</tspan></text>
+  <text x="60" y="290" class="sans" font-size="20" fill="#F3A9BE">Expleo Group · FP&amp;A</text>
+  <text x="60" y="318" class="sans" font-size="20" fill="#F3A9BE">Internship project, 2026</text>
+  <text x="60" y="380" class="serif" font-size="26" font-style="italic" fill="#D9B8C4">From data to decisions.</text>
+
+  <!-- centre: data → model → decision -->
+  <g class="sans" font-size="18" text-anchor="middle">
+    <rect class="node" x="470" y="120" width="230" height="64" rx="18" fill="#3A1C2B" stroke="#6E3E52" stroke-width="2"/>
+    <text class="lbl" x="585" y="158" fill="#D9B8C4">Financial data</text>
+    <rect class="node n2" x="470" y="228" width="230" height="64" rx="18" fill="#3A1C2B" stroke="#6E3E52" stroke-width="2"/>
+    <text class="lbl n2" x="585" y="266" fill="#D9B8C4">Predictive model</text>
+    <rect class="node n3" x="470" y="336" width="230" height="64" rx="18" fill="#3A1C2B" stroke="#6E3E52" stroke-width="2"/>
+    <text class="lbl n3" x="585" y="374" fill="#D9B8C4">Decision</text>
+  </g>
+  <g stroke="#6E3E52" stroke-width="2" fill="none">
+    <path d="M585 186V226M585 294V334"/>
+    <path d="M578 218l7 8 7-8M578 326l7 8 7-8"/>
+  </g>
+
+  <!-- right: history (solid) + forecast (dashed) + uncertainty band -->
+  <rect x="750" y="110" width="400" height="300" rx="22" fill="#331826" stroke="#5A2A3E" stroke-width="1.5"/>
+  <g class="sans" font-size="14" fill="#B993A4">
+    <rect x="776" y="134" width="20" height="3" rx="1.5" fill="#FBF4F1"/><text x="804" y="140">History</text>
+    <path d="M880 135.5h20" stroke="#F3A9BE" stroke-width="3" stroke-dasharray="5 4"/><text x="908" y="140">Forecast</text>
+    <text x="1130" y="140" text-anchor="end" font-size="12" letter-spacing="1.5">ILLUSTRATIVE</text>
+  </g>
+  <g stroke="#4A2536" stroke-width="1"><path d="M776 220H1130M776 290H1130M776 360H1130"/></g>
+  <path d="M1020 160V392" stroke="#6E3E52" stroke-width="1.5" stroke-dasharray="3 5"/>
+
+  <path class="fc" d="M1020 286 L1055 252 L1090 228 L1124 196 L1124 256 L1090 274 L1055 282 Z" fill="url(#band)"/>
+  <use href="#hist" class="draw" fill="none" stroke="#FBF4F1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="fc" d="M1020 286 L1055 268 L1090 252 L1124 228" fill="none" stroke="#F3A9BE" stroke-width="4" stroke-dasharray="9 8" stroke-linecap="round"/>
+
+  <!-- 5. forecast point with discreet pulse -->
+  <circle class="pulse" cx="1124" cy="228" r="7" fill="none" stroke="#F3A9BE" stroke-width="2"/>
+  <circle class="fc" cx="1124" cy="228" r="7" fill="#F3A9BE" stroke="#2A1520" stroke-width="3"/>
+
+  <!-- 2. luminous cursor with tooltip: "Actual" on history, "Forecast" after -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.92;1" dur="7s" begin="3.4s" repeatCount="indefinite"/>
+    <animateMotion dur="7s" begin="3.4s" repeatCount="indefinite"><mpath href="#full"/></animateMotion>
+    <circle r="11" fill="url(#glow)"/>
+    <circle r="4" fill="#FFFFFF"/>
+    <g class="sans" font-size="13" font-weight="700" letter-spacing="1" text-anchor="middle">
+      <g opacity="1">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.66;.7;1" dur="7s" begin="3.4s" repeatCount="indefinite"/>
+        <rect x="-38" y="-46" width="76" height="26" rx="13" fill="#FBF4F1"/>
+        <text y="-28" fill="#2A1520">Actual</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.66;.7;1" dur="7s" begin="3.4s" repeatCount="indefinite"/>
+        <rect x="-44" y="-46" width="88" height="26" rx="13" fill="#F3A9BE"/>
+        <text y="-28" fill="#2A1520">Forecast</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- sparkles, static -->
+  <path d="M432 114 l4.2 9.8 9.8 4.2 -9.8 4.2 -4.2 9.8 -4.2 -9.8 -9.8 -4.2 9.8 -4.2z" fill="#F3A9BE"/>
+  <path d="M412 162 l2.4 5.6 5.6 2.4 -5.6 2.4 -2.4 5.6 -2.4 -5.6 -5.6 -2.4 5.6 -2.4z" fill="#F7C3D2"/>
+  <path d="M720 430 l3.0 7.0 7.0 3.0 -7.0 3.0 -3.0 7.0 -3.0 -7.0 -7.0 -3.0 7.0 -3.0z" fill="#C98B9A"/>
+  <path d="M1168 87 l2.7 6.3 6.3 2.7 -6.3 2.7 -2.7 6.3 -2.7 -6.3 -6.3 -2.7 6.3 -2.7z" fill="#F7C3D2"/>
+  <path d="M360 371 l2.7 6.3 6.3 2.7 -6.3 2.7 -2.7 6.3 -2.7 -6.3 -6.3 -2.7 6.3 -2.7z" fill="#F3A9BE"/>
+
+  <!-- bottom: tools, static -->
+  <path d="M60 446H1140" stroke="url(#rg)" stroke-width="1.2" opacity=".6"/>
+  <text x="60" y="484" class="sans" font-size="19" letter-spacing="2" fill="#D9B8C4">Python <tspan fill="#C2577A">·</tspan> Forecasting <tspan fill="#C2577A">·</tspan> Risk <tspan fill="#C2577A">·</tspan> Power BI</text>
+  <text x="1140" y="484" class="serif" font-size="22" font-style="italic" text-anchor="end" fill="#F3A9BE">Tangier · EMSI ♡</text>
+</svg>

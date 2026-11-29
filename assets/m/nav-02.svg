@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="120" viewBox="0 0 230 120" role="img" aria-labelledby="t d">
+  <title id="t">Go to Skills</title>
+  <desc id="d">Jump to the Skills section</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#24111B"/><stop offset="1" stop-color="#341827"/></linearGradient>
+    <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7C3D2"/><stop offset=".5" stop-color="#C98B9A"/><stop offset="1" stop-color="#F3A9BE"/></linearGradient>
+    <linearGradient id="rgh" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="230" y2="0"><stop offset="0" stop-color="#F3A9BE" stop-opacity="0"/><stop offset=".5" stop-color="#F3A9BE"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></linearGradient>
+    <radialGradient id="blush"><stop offset="0" stop-color="#F3A9BE" stop-opacity=".20"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pearl" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#F7E6EA"/><stop offset="1" stop-color="#D9B8C4"/></radialGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".3" stop-color="#F7C3D2"/><stop offset="1" stop-color="#F3A9BE" stop-opacity="0"/></radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <clipPath id="card"><rect width="230" height="120" rx="30"/></clipPath>
+    
+  </defs>
+  <style>
+.serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
+.sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
+.in{animation:rise .8s cubic-bezier(.2,.8,.2,1) var(--d,0s) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.fade{animation:fade .8s ease-out var(--d,0s) both}
+@keyframes fade{from{opacity:0}}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 4s ease-in-out var(--d,0s) infinite}
+@keyframes tw{0%,100%{opacity:.35;transform:scale(.7) rotate(0deg)}50%{opacity:1;transform:scale(1) rotate(25deg)}}
+.gl{animation:gl 5s ease-in-out var(--d,0s) infinite}
+@keyframes gl{0%,100%{opacity:.12}50%{opacity:.9}}
+.live{animation:gl 2s ease-in-out infinite}
+.sw{animation:sw 6s ease-in-out 0.5s infinite}@keyframes sw{0%{transform:translateX(0)}30%,100%{transform:translateX(490px)}}
+.arr{animation:arr 2s ease-in-out var(--d) infinite}@keyframes arr{50%{transform:translateY(4px)}}
+.sweep{animation:sweep 9s ease-in-out 1.5s infinite}
+@keyframes sweep{0%{transform:translateX(0)}35%,100%{transform:translateX(930px)}}</style>
+  
+  <g clip-path="url(#card)"><rect width="230" height="120" fill="url(#bg)"/>
+    <g transform="skewX(-20)"><rect class="sw" x="-160" y="0" width="90" height="120" fill="url(#shine)"/></g></g>
+  <rect x="1.5" y="1.5" width="227" height="117" rx="29" fill="none" stroke="url(#rg)" stroke-width="2.5"/>
+  <text x="115.0" y="46.0" class="sans" font-size="22" letter-spacing="2" fill="#C2577A" text-anchor="middle">02</text>
+  <text x="115.0" y="90.0" class="serif" font-size="34" font-style="italic" fill="#FBF4F1" text-anchor="middle">Skills</text>
+  
+</svg>

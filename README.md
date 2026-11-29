@@ -1,20 +1,25 @@
+<a name="top"></a>
+
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Fatima Zahrae Chakib — Financial Engineering, AI and Data Analytics. From data to decisions."/>
+<picture><source media="(max-width: 640px)" srcset="assets/m/hero.svg"><img src="assets/hero.svg" width="100%" alt="Fatima Zahrae Chakib — Financial Engineering, AI, Data Analytics. I turn financial data into forecasts, and forecasts into decisions. Open to PFE and finance and data roles."/></picture>
 
-### Financial Engineering & Artificial Intelligence | Actuarial Science & Finance
-**Data-Driven Strategy · Risk Intelligence · Financial Modeling**
+<a href="#project"><picture><source media="(max-width: 640px)" srcset="assets/m/nav-01.svg"><img src="assets/nav-01.svg" width="19.4%" alt="Go to Project"/></picture></a><a href="#skills"><picture><source media="(max-width: 640px)" srcset="assets/m/nav-02.svg"><img src="assets/nav-02.svg" width="19.4%" alt="Go to Skills"/></picture></a><a href="#career"><picture><source media="(max-width: 640px)" srcset="assets/m/nav-03.svg"><img src="assets/nav-03.svg" width="19.4%" alt="Go to Career"/></picture></a><a href="#certs"><picture><source media="(max-width: 640px)" srcset="assets/m/nav-04.svg"><img src="assets/nav-04.svg" width="19.4%" alt="Go to Certifications"/></picture></a><a href="#contact"><picture><source media="(max-width: 640px)" srcset="assets/m/nav-05.svg"><img src="assets/nav-05.svg" width="19.4%" alt="Go to Contact"/></picture></a>
 
-📍 Tangier, Morocco &nbsp;·&nbsp; 🎓 5th year, EMSI Tangier &nbsp;·&nbsp; 🗣️ French · English · Arabic
+<picture><source media="(max-width: 640px)" srcset="assets/m/marquee.svg"><img src="assets/marquee.svg" width="100%" alt="FP&A · Forecasting · Risk intelligence · Actuarial science · Financial modelling · Python · XGBoost · Power BI · Data-driven strategy"/></picture>
 
-</div>
+<a name="project"></a>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<picture><source media="(max-width: 640px)" srcset="assets/m/section-01.svg"><img src="assets/section-01.svg" width="100%" alt="01 — Featured project"/></picture>
 
-## 🎀 Featured project: AI-driven FP&A Forecasting
-*Expleo Group · Financial Engineering & AI internship · July–August 2026*
+<picture><source media="(max-width: 640px)" srcset="assets/m/project.svg"><img src="assets/project.svg" width="100%" alt="AI-driven FP&A Forecasting at Expleo Group (July–August 2026): data, trend and seasonality, XGBoost, forecast, dashboard."/></picture>
 
-<img src="assets/flagship.svg" width="100%" alt="Pipeline: data, trend and seasonality analysis, XGBoost, forecast, dashboard."/>
+<details>
+<summary><picture><source media="(max-width: 640px)" srcset="assets/m/open-case.svg"><img src="assets/open-case.svg" width="46%" alt="Open the case study"/></picture></summary>
+
+<br/>
+
+<img src="assets/approach.svg" width="100%" alt="From data to decisions: financial data, predictive model, decision. Illustrative chart of history and forecast."/>
 
 | | |
 |---|---|
@@ -23,55 +28,44 @@
 | **Tools** | Python · XGBoost · time series forecasting · Power BI |
 | **Deliverables** | Forecasting pipeline · model report · dashboard · documentation |
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+</details>
 
-## 💼 What I'm looking for
+<br/>
 
-An **end-of-studies internship (PFE)** or a **first role** in:
+<a name="skills"></a>
 
-- **FP&A**: budgeting, forecasting, performance tracking
-- **Financial modelling & analysis**
-- **Risk & actuarial**: insurance and financial risk
-- **Finance × data**: forecasting and predictive analytics with Python
+<picture><source media="(max-width: 640px)" srcset="assets/m/section-02.svg"><img src="assets/section-02.svg" width="100%" alt="02 — Skills"/></picture>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<picture><source media="(max-width: 640px)" srcset="assets/m/skills.svg"><img src="assets/skills.svg" width="100%" alt="Finance: FP&A and budgeting, financial modelling, corporate finance, actuarial science and risk, accounting, audit and tax. Data Analytics: Python, Power BI dashboards, advanced Excel, statistics, data visualisation. AI & Forecasting: time series forecasting, XGBoost, machine learning, predictive analytics."/></picture>
 
-## 🧰 Skills
+<br/>
 
-| 💰 Finance | 📊 Data Analytics | 🤖 AI & Forecasting |
-|---|---|---|
-| FP&A · budgeting | Python | Time series forecasting |
-| Financial modelling & analysis | Power BI · dashboards | XGBoost |
-| Corporate finance | Advanced Excel | Machine learning |
-| Actuarial science · risk | Statistics | Predictive analytics |
-| Accounting · audit · tax | Data visualisation | |
+<a name="career"></a>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<picture><source media="(max-width: 640px)" srcset="assets/m/section-03.svg"><img src="assets/section-03.svg" width="100%" alt="03 — Career"/></picture>
 
-## 📈 Experience
+<picture><source media="(max-width: 640px)" srcset="assets/m/career.svg"><img src="assets/career.svg" width="100%" alt="Sep 2024: Accounting & Financial Advisory intern, Cabinet BRIMOU. Jul 2025: Finance & Tax Analyst intern, Direction Générale des Impôts. Jul–Aug 2026: Financial Engineering & AI intern, Expleo Group."/></picture>
 
-- **Financial Engineering & AI Intern**, Expleo Group, Tangier · *Jul–Aug 2026*: AI-driven FP&A forecasting with time series models and XGBoost.
-- **Finance & Tax Analyst Intern**, Direction Générale des Impôts, Tangier · *Jul 2025*: tax procedures and their impact on businesses.
-- **Accounting & Financial Advisory Intern**, Cabinet BRIMOU, Tangier · *Sep 2024*: bookkeeping, financial documents, audit exposure.
+<br/>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<a name="certs"></a>
 
-## 📜 Certifications
+<picture><source media="(max-width: 640px)" srcset="assets/m/section-04.svg"><img src="assets/section-04.svg" width="100%" alt="04 — Certifications"/></picture>
 
-- **RiskWise: Insurance & Your Financial Future**, University of Illinois Urbana-Champaign · 2026
-- **Corporate Financial Decision-Making for Value Creation**, University of Melbourne · 2025
-- **Foundations of Business Strategy**, University of Virginia · 2025
-- **Managerial Accounting Fundamentals**, University of Virginia · 2024
-- **Recruiting, Hiring & Onboarding Employees**, University of Minnesota · 2024
+<picture><source media="(max-width: 640px)" srcset="assets/m/certs.svg"><img src="assets/certs.svg" width="100%" alt="RiskWise: Insurance & Your Financial Future, UIUC, 2026. Corporate Financial Decision-Making for Value Creation, University of Melbourne, 2025. Foundations of Business Strategy, University of Virginia, 2025. Managerial Accounting Fundamentals, University of Virginia, 2024. Recruiting, Hiring & Onboarding Employees, University of Minnesota, 2024."/></picture>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<br/>
 
-<div align="center">
+<a name="contact"></a>
 
-<img src="assets/closing-bell.svg" width="100%" alt="Open to PFE and opportunities in finance, risk, data and forecasting."/>
+<picture><source media="(max-width: 640px)" srcset="assets/m/section-05.svg"><img src="assets/section-05.svg" width="100%" alt="05 — Contact"/></picture>
 
-<a href="https://www.linkedin.com/in/fatima-zahrae-chakib-676517253/"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn"/></a>
-&nbsp;
-<a href="mailto:fzchakib2016@gmail.com"><img src="assets/btn-email.svg" height="52" alt="Email"/></a>
+<picture><source media="(max-width: 640px)" srcset="assets/m/contact.svg"><img src="assets/contact.svg" width="100%" alt="Open to an end-of-studies internship (PFE) or a first role in FP&A, financial modelling, risk and actuarial, finance and data."/></picture>
+
+<a href="https://www.linkedin.com/in/fatima-zahrae-chakib-676517253/"><picture><source media="(max-width: 640px)" srcset="assets/m/btn-linkedin.svg"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn"/></picture></a>&nbsp;&nbsp;<a href="mailto:fzchakib2016@gmail.com"><picture><source media="(max-width: 640px)" srcset="assets/m/btn-email.svg"><img src="assets/btn-email.svg" width="32%" alt="Email"/></picture></a>
+
+<br/><br/>
+
+<a href="#top"><picture><source media="(max-width: 640px)" srcset="assets/m/footer.svg"><img src="assets/footer.svg" width="100%" alt="Crafted in Tangier, 2026 — back to top"/></picture></a>
 
 </div>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+  <title id="t">03 — Performance history</title>
+  <desc id="d">Three internships, each one a step up. 2024: Accounting and Financial Advisory Intern, Cabinet BRIMOU. 2025: Finance and Tax Analyst Intern, Direction Générale des Impôts. 2026: Financial Engineering and AI Intern, Expleo Group.</desc>
+  <defs>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#F6D3DC"/><stop offset="1" stop-color="#E8A0B4"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#E8A0B4"/><stop offset="1" stop-color="#C2577A"/>
+    </linearGradient>
+    <style>
+      .serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
+      .sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
+      .b{transform-box:fill-box;transform-origin:bottom;animation:g 1s cubic-bezier(.2,.8,.2,1) both}
+      .b2{animation-delay:.25s}.b3{animation-delay:.5s}
+      .lbl{animation:f .6s ease-out both}
+      @keyframes g{from{transform:scaleY(0)}}
+      @keyframes f{from{opacity:0}}
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="1197" height="437" rx="32" fill="#FFFBFC" stroke="#F0CBD5" stroke-width="3"/>
+  <text x="64" y="70" class="sans" font-size="13" letter-spacing="3.5" fill="#C2577A">03 · PERFORMANCE HISTORY</text>
+  <text x="1136" y="70" class="sans" font-size="13" letter-spacing="2" fill="#B48A9C" text-anchor="end">three internships · one upward trend</text>
+
+  <path d="M64 380H1136" stroke="#F0CBD5" stroke-width="2"/>
+
+  <!-- 2024 -->
+  <rect class="b" x="64" y="340" width="40" height="40" rx="8" fill="url(#bar)"/>
+  <g class="sans lbl" style="animation-delay:.6s">
+    <text x="128" y="120" font-size="12" letter-spacing="2.5" fill="#B48A9C">SEPT 2024</text>
+    <text x="128" y="152" class="serif" font-size="25" fill="#3B1F2B">Cabinet BRIMOU</text>
+    <text x="128" y="178" font-size="15" fill="#C2577A">Accounting &amp; Financial Advisory</text>
+    <text x="128" y="214" font-size="14" fill="#6E4A5C">Booking, classifying and</text>
+    <text x="128" y="236" font-size="14" fill="#6E4A5C">processing financial records;</text>
+    <text x="128" y="258" font-size="14" fill="#6E4A5C">first contact with audit.</text>
+  </g>
+
+  <!-- 2025 -->
+  <rect class="b b2" x="420" y="310" width="40" height="70" rx="8" fill="url(#bar)"/>
+  <g class="sans lbl" style="animation-delay:.85s">
+    <text x="484" y="120" font-size="12" letter-spacing="2.5" fill="#B48A9C">JULY 2025</text>
+    <text x="484" y="152" class="serif" font-size="25" fill="#3B1F2B">Direction Générale des Impôts</text>
+    <text x="484" y="178" font-size="15" fill="#C2577A">Finance &amp; Tax Analyst</text>
+    <text x="484" y="214" font-size="14" fill="#6E4A5C">Tax procedures and frameworks,</text>
+    <text x="484" y="236" font-size="14" fill="#6E4A5C">and how they shape businesses</text>
+    <text x="484" y="258" font-size="14" fill="#6E4A5C">and economic activity.</text>
+  </g>
+
+  <!-- 2026 -->
+  <rect class="b b3" x="800" y="262" width="40" height="118" rx="8" fill="url(#bar3)"/>
+  <g class="sans lbl" style="animation-delay:1.1s">
+    <text x="864" y="120" font-size="12" letter-spacing="2.5" fill="#B48A9C">JULY — AUG 2026</text>
+    <text x="864" y="152" class="serif" font-size="25" fill="#3B1F2B">Expleo Group</text>
+    <text x="864" y="178" font-size="15" fill="#C2577A" font-weight="600">Financial Engineering &amp; AI</text>
+    <text x="864" y="214" font-size="14" fill="#6E4A5C">AI-driven FP&amp;A forecasting:</text>
+    <text x="864" y="236" font-size="14" fill="#6E4A5C">time series and XGBoost for</text>
+    <text x="864" y="258" font-size="14" fill="#6E4A5C">budget planning.</text>
+    <rect x="864" y="280" width="122" height="28" rx="14" fill="#3B1F2B"/>
+    <text x="925" y="299" text-anchor="middle" font-size="11" letter-spacing="2" font-weight="700" fill="#FCE8EE">ALL-TIME HIGH</text>
+  </g>
+
+  <!-- trend line over the bars -->
+  <path class="lbl" style="animation-delay:1.3s" d="M84 330 Q 300 322 440 302 T 820 254" fill="none" stroke="#C2577A" stroke-width="2.5" stroke-dasharray="5 7" stroke-linecap="round"/>
+  <circle class="lbl" style="animation-delay:1.3s" cx="820" cy="254" r="6" fill="#C2577A" stroke="#fff" stroke-width="3"/>
+
+  <g class="sans" font-size="12" letter-spacing="2" fill="#B48A9C">
+    <text x="84" y="406" text-anchor="middle">Q3·24</text>
+    <text x="440" y="406" text-anchor="middle">Q3·25</text>
+    <text x="820" y="406" text-anchor="middle">Q3·26</text>
+  </g>
+</svg>

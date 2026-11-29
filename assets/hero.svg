@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="t d">
+  <title id="t">The Fatima Index — Fatima Zahrae Chakib</title>
+  <desc id="d">Financial Engineering and Artificial Intelligence. Annual report, edition 2026. Ticker FZC, rating AAA.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF7F8"/>
+      <stop offset=".55" stop-color="#FCE8EE"/>
+      <stop offset="1" stop-color="#F6DCE2"/>
+    </linearGradient>
+    <linearGradient id="rosegold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B76E79"/>
+      <stop offset=".5" stop-color="#D99AA6"/>
+      <stop offset="1" stop-color="#C98B5E"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8A0B4" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#E8A0B4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx=".35" cy=".35" r=".7">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".6" stop-color="#F7E6EA"/>
+      <stop offset="1" stop-color="#E2C4CC"/>
+    </radialGradient>
+    <clipPath id="card"><rect x="0" y="0" width="1200" height="460" rx="36"/></clipPath>
+    <style>
+      .serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
+      .sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
+      .line{stroke-dasharray:900;animation:draw 3.2s ease-out .4s both}
+      .fc{stroke-dasharray:6 8;animation:fade 1s ease-out 3.4s both}
+      .band{animation:fade 1.2s ease-out 3.4s both}
+      .areaf{animation:fade 1.6s ease-out 2s both}
+      .dot{animation:fade .5s ease-out 3.4s both, pulse 2.4s ease-in-out 4s infinite}
+      .tw{animation:tw 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      .tw2{animation-delay:1s}.tw3{animation-delay:2s}
+      .rise{animation:rise .9s ease-out both}
+      .r1{animation-delay:.1s}.r2{animation-delay:.3s}.r3{animation-delay:.5s}.r4{animation-delay:.7s}
+      @keyframes draw{from{stroke-dashoffset:900}}
+      @keyframes fade{from{opacity:0}}
+      @keyframes pulse{0%,100%{r:6}50%{r:9}}
+      @keyframes tw{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
+      @keyframes rise{from{opacity:0;transform:translateY(10px)}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="460" fill="url(#bg)"/>
+    <!-- fine grid, like ruled ledger paper -->
+    <g stroke="#E9C3CD" stroke-width="1" opacity=".45">
+      <path d="M640 120H1150M640 180H1150M640 240H1150M640 300H1150M640 360H1150"/>
+    </g>
+    <circle cx="1120" cy="-40" r="190" fill="#F3C9D4" opacity=".35"/>
+    <circle cx="-30" cy="470" r="160" fill="#F7D6DE" opacity=".5"/>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="457" rx="35" fill="none" stroke="#E7B7C3" stroke-width="3"/>
+
+  <!-- header strip -->
+  <g class="sans rise r1" font-size="13" letter-spacing="3.5" fill="#9C6B87">
+    <text x="64" y="66">ANNUAL REPORT · EDITION 2026</text>
+    <text x="1136" y="66" text-anchor="end">TANGIER · MOROCCO</text>
+  </g>
+  <path d="M64 84H1136" stroke="url(#rosegold)" stroke-width="1.5"/>
+
+  <!-- identity -->
+  <g class="rise r2">
+    <text x="64" y="150" class="serif" font-size="30" font-style="italic" fill="#B76E79">The Fatima Index</text>
+    <text x="64" y="222" class="serif" font-size="64" fill="#3B1F2B">Fatima Zahrae</text>
+    <text x="64" y="290" class="serif" font-size="64" fill="#3B1F2B">Chakib<tspan fill="#C2577A">.</tspan></text>
+  </g>
+  <g class="rise r3">
+    <text x="64" y="336" class="sans" font-size="17" letter-spacing="1.5" fill="#6E4A5C">Financial Engineering <tspan fill="#C2577A">×</tspan> Artificial Intelligence</text>
+    <text x="64" y="362" class="sans" font-size="15" fill="#9C7A8A">Actuarial Science &amp; Finance · FP&amp;A · Risk · Forecasting</text>
+  </g>
+
+  <!-- ticker chips -->
+  <g class="sans rise r4" font-size="13" font-weight="600" letter-spacing="1.5">
+    <rect x="64" y="384" width="162" height="34" rx="17" fill="#3B1F2B"/>
+    <text x="145" y="406" text-anchor="middle" fill="#FCE8EE">CASABLANCA: FZC</text>
+    <rect x="236" y="384" width="116" height="34" rx="17" fill="#FFFFFF" stroke="#E7B7C3"/>
+    <text x="294" y="406" text-anchor="middle" fill="#C2577A">▲ BULLISH</text>
+    <rect x="362" y="384" width="124" height="34" rx="17" fill="#FFFFFF" stroke="#E7B7C3"/>
+    <text x="424" y="406" text-anchor="middle" fill="#B76E79">RATING AAA</text>
+  </g>
+
+  <!-- the chart: history (solid) + forecast (dashed) -->
+  <g>
+    <text x="640" y="110" class="sans" font-size="12" letter-spacing="2.5" fill="#B48A9C">FZC · GROWTH OF A CAREER</text>
+    <path class="areaf" d="M640 352 L700 336 L750 344 L800 306 L850 318 L900 270 L950 282 L1000 226 L1040 236 L1040 380 L640 380 Z" fill="url(#area)"/>
+    <path class="line" d="M640 352 L700 336 L750 344 L800 306 L850 318 L900 270 L950 282 L1000 226 L1040 236" fill="none" stroke="url(#rosegold)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="band" d="M1040 236 L1090 182 L1140 130 L1140 196 L1090 222 Z" fill="#E8A0B4" opacity=".22"/>
+    <path class="fc" d="M1040 236 L1090 202 L1140 160" fill="none" stroke="#C2577A" stroke-width="3" stroke-linecap="round"/>
+    <circle class="dot" cx="1040" cy="236" r="6" fill="#C2577A" stroke="#FFF" stroke-width="3"/>
+    <g class="sans band" font-size="12" fill="#9C6B87">
+      <text x="1040" y="266" text-anchor="middle">today</text>
+      <text x="1140" y="118" text-anchor="end" fill="#C2577A" font-weight="600">forecast ↗</text>
+    </g>
+    <g class="sans" font-size="11" fill="#B48A9C" letter-spacing="1">
+      <text x="700" y="400" text-anchor="middle">2024</text>
+      <text x="870" y="400" text-anchor="middle">2025</text>
+      <text x="1040" y="400" text-anchor="middle">2026</text>
+      <text x="1140" y="400" text-anchor="end">next</text>
+    </g>
+  </g>
+
+  <!-- pearls & sparkles -->
+  <g>
+    <circle cx="560" cy="140" r="7" fill="url(#pearl)"/>
+    <circle cx="578" cy="160" r="5" fill="url(#pearl)"/>
+    <circle cx="590" cy="184" r="4" fill="url(#pearl)"/>
+    <path class="tw" d="M520 210 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z" fill="#E8A0B4"/>
+    <path class="tw tw2" d="M600 330 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#C98B5E"/>
+    <path class="tw tw3" d="M1160 300 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#C2577A"/>
+    <path class="tw tw2" d="M470 120 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" fill="#B76E79"/>
+  </g>
+</svg>

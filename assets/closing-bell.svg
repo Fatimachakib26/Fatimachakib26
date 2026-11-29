@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="t d">
+  <title id="t">06 — Closing bell: open a position</title>
+  <desc id="d">Open to internships, a final-year project (PFE) or a first role in finance, risk and data. Contact links are below.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FCE8EE"/><stop offset="1" stop-color="#F6DCE2"/>
+    </linearGradient>
+    <style>
+      .serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
+      .sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
+      .blink{animation:b 1.6s ease-in-out infinite}
+      @keyframes b{50%{opacity:.25}}
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="1197" height="237" rx="32" fill="url(#bg)" stroke="#E7B7C3" stroke-width="3"/>
+  <text x="64" y="70" class="sans" font-size="13" letter-spacing="3.5" fill="#C2577A">06 · CLOSING BELL</text>
+  <g class="sans" font-size="13" letter-spacing="2" fill="#3B1F2B" text-anchor="end">
+    <circle class="blink" cx="1010" cy="65" r="5" fill="#C2577A"/>
+    <text x="1136" y="70">MARKET OPEN</text>
+  </g>
+  <text x="64" y="134" class="serif" font-size="44" fill="#3B1F2B">Ready to <tspan font-style="italic" fill="#C2577A">open a position?</tspan></text>
+  <text x="64" y="178" class="sans" font-size="17" fill="#6E4A5C">Internship · PFE · first role in finance, risk &amp; data. Let’s talk numbers.</text>
+  <text x="1136" y="198" class="serif" font-size="26" font-style="italic" fill="#B76E79" text-anchor="end">— Fatima Zahrae ✦</text>
+</svg>

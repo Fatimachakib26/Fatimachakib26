@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+  <title id="t">01 — Prospectus</title>
+  <desc id="d">Fifth-year Financial Engineering student, Actuarial Science and Finance track, EMSI Tangier. Turns financial data into decisions: FP&amp;A, forecasting, risk modelling and applied AI. Languages: French, English, Arabic.</desc>
+  <defs>
+    <linearGradient id="rg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B76E79"/><stop offset="1" stop-color="#C98B5E"/>
+    </linearGradient>
+    <style>
+      .serif{font-family:'Didot','Bodoni 72','Playfair Display','Cormorant Garamond',Georgia,'Times New Roman',serif}
+      .sans{font-family:'Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif}
+      .k{font-size:12px;letter-spacing:2.4px;fill:#B48A9C}
+      .v{font-size:16px;fill:#3B1F2B}
+      .row{animation:in .6s ease-out both}
+      @keyframes in{from{opacity:0;transform:translateX(8px)}}
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="1197" height="397" rx="32" fill="#FFFBFC" stroke="#F0CBD5" stroke-width="3"/>
+
+  <text x="64" y="70" class="sans" font-size="13" letter-spacing="3.5" fill="#C2577A">01 · PROSPECTUS</text>
+  <text x="64" y="118" class="serif" font-size="40" fill="#3B1F2B">Where <tspan font-style="italic" fill="#B76E79">finance</tspan> meets <tspan font-style="italic" fill="#B76E79">intelligence</tspan>.</text>
+
+  <g class="sans" font-size="17" fill="#6E4A5C">
+    <text x="64" y="172">Fifth-year Financial Engineering student,</text>
+    <text x="64" y="200">Actuarial Science &amp; Finance track at EMSI Tangier.</text>
+    <text x="64" y="244">I turn financial data into decisions people can act on:</text>
+    <text x="64" y="272">FP&amp;A, revenue forecasting, risk modelling, and the</text>
+    <text x="64" y="300">machine learning that makes all of it sharper.</text>
+  </g>
+  <text x="64" y="352" class="serif" font-size="20" font-style="italic" fill="#C2577A">“ Numbers tell stories. I make sure they end well. ”</text>
+
+  <!-- term sheet -->
+  <rect x="690" y="52" width="446" height="296" rx="22" fill="#FCEEF2"/>
+  <text x="716" y="86" class="serif" font-size="20" font-style="italic" fill="#B76E79">Term sheet</text>
+  <path d="M716 100H1110" stroke="url(#rg)" stroke-width="1.5"/>
+  <g class="sans">
+    <g class="row" style="animation-delay:.1s"><text x="716" y="134" class="k">ISSUER</text><text x="1110" y="134" class="v" text-anchor="end">Fatima Zahrae Chakib</text></g>
+    <path d="M716 150H1110" stroke="#F0CBD5"/>
+    <g class="row" style="animation-delay:.25s"><text x="716" y="180" class="k">SECTOR</text><text x="1110" y="180" class="v" text-anchor="end">Finance × AI × Risk</text></g>
+    <path d="M716 196H1110" stroke="#F0CBD5"/>
+    <g class="row" style="animation-delay:.4s"><text x="716" y="226" class="k">HEADQUARTERS</text><text x="1110" y="226" class="v" text-anchor="end">Tangier, Morocco</text></g>
+    <path d="M716 242H1110" stroke="#F0CBD5"/>
+    <g class="row" style="animation-delay:.55s"><text x="716" y="272" class="k">LISTED ON</text><text x="1110" y="272" class="v" text-anchor="end">FR · EN · AR</text></g>
+    <path d="M716 288H1110" stroke="#F0CBD5"/>
+    <g class="row" style="animation-delay:.7s"><text x="716" y="320" class="k">CREDIT RATING</text><text x="1110" y="320" class="v" text-anchor="end"><tspan fill="#C2577A" font-weight="700">AAA</tspan> <tspan fill="#9C7A8A" font-size="13">ambitious · analytical · adaptable</tspan></text></g>
+  </g>
+</svg>

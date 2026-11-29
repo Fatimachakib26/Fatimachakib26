@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="l" gradientUnits="userSpaceOnUse" x1="50" y1="0" x2="1150" y2="0">
+      <stop offset="0" stop-color="#E7B7C3" stop-opacity="0"/><stop offset=".5" stop-color="#C2577A"/><stop offset="1" stop-color="#E7B7C3" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="g"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#F7B8CA"/><stop offset="1" stop-color="#F7B8CA" stop-opacity="0"/></radialGradient>
+    <style>
+      .tw{transform-box:fill-box;transform-origin:center;animation:tw 3s ease-in-out infinite}
+      @keyframes tw{0%,100%{transform:scale(.75) rotate(0deg);opacity:.6}50%{transform:scale(1) rotate(45deg);opacity:1}}
+      .run{animation:run 5s ease-in-out infinite}
+      @keyframes run{0%{transform:translateX(0);opacity:0}10%,90%{opacity:1}100%{transform:translateX(1100px);opacity:0}}
+    </style>
+  </defs>
+  <path d="M50 20H560M640 20H1150" stroke="url(#l)" stroke-width="2"/>
+  <circle class="run" cx="50" cy="20" r="8" fill="url(#g)"/>
+  <path class="tw" d="M600 6 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#C2577A"/>
+</svg>
